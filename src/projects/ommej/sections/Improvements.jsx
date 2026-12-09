@@ -1,5 +1,5 @@
 import { Callout, Eyebrow } from '../../../components/case-study';
-import shared from './shared.module.css';
+import shared from '../../../components/case-study/CaseLayout.module.css';
 import styles from './Improvements.module.css';
 
 /** section/improvements — what I'd do differently, and the takeaway. */

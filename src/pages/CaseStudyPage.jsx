@@ -14,12 +14,12 @@ export default function CaseStudyPage() {
   const { CaseStudy } = project;
 
   return (
-    <>
+    <div className={styles.page}>
       <PageMeta title={project.title} description={project.description} />
       <Suspense fallback={<div className={styles.loading} role="status" aria-label="Loading case study" />}>
         <CaseStudy project={project} />
       </Suspense>
       <ContactSection />
-    </>
+    </div>
   );
 }

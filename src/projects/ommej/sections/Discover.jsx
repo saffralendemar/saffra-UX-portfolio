@@ -1,7 +1,7 @@
 import { BulletList, Callout, Eyebrow } from '../../../components/case-study';
-import Media from './Media';
-import ScrollFigure from './ScrollFigure';
-import shared from './shared.module.css';
+import Media from '../../../components/media/Media';
+import ScrollFigure from '../../../components/case-study/ScrollFigure';
+import shared from '../../../components/case-study/CaseLayout.module.css';
 import styles from './Discover.module.css';
 
 /** section/discover — usage data, interviews and the heuristic evaluation of the original flow. */

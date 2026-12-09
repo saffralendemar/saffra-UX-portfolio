@@ -1,8 +1,8 @@
 import Button from '../../../components/ui/Button';
 import { ArrowDownIcon } from '../../../components/ui/icons';
 import { MetaList } from '../../../components/case-study';
-import Media from './Media';
-import shared from './shared.module.css';
+import Media from '../../../components/media/Media';
+import shared from '../../../components/case-study/CaseLayout.module.css';
 import styles from './Solution.module.css';
 
 /** overlay/flow-arrows — two QR entry points joining into the web onboarding. */

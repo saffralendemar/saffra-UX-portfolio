@@ -1,4 +1,4 @@
-import shared from './shared.module.css';
+import shared from './CaseLayout.module.css';
 
 /**
  * ScrollFigure — a wide diagram that keeps a readable size on small screens and scrolls sideways.

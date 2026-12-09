@@ -1,3 +1,10 @@
+/* Same warm page background as the home page, so it runs behind the contact section to the footer. */
+.page {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg-page);
+}
+
 .loading {
   min-height: 100vh;
 }

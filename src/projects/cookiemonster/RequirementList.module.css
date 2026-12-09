@@ -1,39 +1,23 @@
+/* Same type and markers as the shared BulletList; persona dots follow each item. */
 .list {
   display: flex;
   flex-direction: column;
   gap: var(--space-2);
   margin: 0;
-  padding: 0;
-  list-style: none;
+  padding: 0 0 0 var(--space-6);
+  color: var(--color-ink);
   font-family: var(--font-body);
   font-weight: var(--weight-regular);
-  font-size: var(--text-md);
+  font-size: var(--text-body);
   line-height: var(--leading-relaxed);
+  list-style: disc;
 }
 
-.item,
-.dropped {
-  display: flex;
+.row {
+  display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-2);
-}
-
-.item {
-  position: relative;
-  padding-left: 27px;
-  color: var(--color-ink);
-}
-
-.item::before {
-  content: '';
-  position: absolute;
-  left: 10px;
-  top: calc(0.85em - 2.5px);
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: currentColor;
+  column-gap: var(--space-2);
 }
 
 .dropped {
@@ -47,4 +31,10 @@
 .personas {
   display: inline-flex;
   gap: var(--space-2);
+}
+
+@media (max-width: 767px) {
+  .list {
+    font-size: var(--text-md);
+  }
 }

@@ -1,5 +1,5 @@
 import { Tag } from '../../../components/ui/Tag';
-import shared from './shared.module.css';
+import shared from '../../../components/case-study/CaseLayout.module.css';
 
 /** tag/phase "AI-assisted" next to an eyebrow heading. */
 export default function AiTag() {

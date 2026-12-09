@@ -16,3 +16,5 @@ export { SectionTitle, Eyebrow, SubHeading, Paragraph, Highlight, BulletList, Ca
 export { default as InfoCard } from './InfoCard';
 export { default as Bleed } from './Bleed';
 export { default as StatCard } from './StatCard';
+export { default as ScrollFigure } from './ScrollFigure';
+export { default as ProcessSteps } from './ProcessSteps';

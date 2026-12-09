@@ -1,4 +1,4 @@
-import shared from './shared.module.css';
+import shared from '../../../components/case-study/CaseLayout.module.css';
 import styles from './ProjectFeature.module.css';
 
 /** card/project-feature — the project's title card with the admin + app mockups. */

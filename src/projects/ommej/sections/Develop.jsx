@@ -1,8 +1,8 @@
 import { Eyebrow } from '../../../components/case-study';
 import AiTag from './AiTag';
-import Media from './Media';
-import ScrollFigure from './ScrollFigure';
-import shared from './shared.module.css';
+import Media from '../../../components/media/Media';
+import ScrollFigure from '../../../components/case-study/ScrollFigure';
+import shared from '../../../components/case-study/CaseLayout.module.css';
 import styles from './Develop.module.css';
 
 const SKETCHES = [
@@ -72,8 +72,7 @@ export default function Develop() {
         <ScrollFigure label="Mid-fidelity prototype screens (scrollable)" minWidth="760px">
           <Media
             src="/images/ommej/prototype-screens.webp"
-            box={{ width: 1089.5, height: 391 }}
-            bleed={[8, 7, 23, 29.5]}
+            box={{ width: 1126, height: 422 }}
             alt="Five mid-fidelity prototype screens: “How are you, really?”, “A step towards getting help” with a video for invited children, a sample mood question, “Are you new here?” with sign-up or log-in, and the invitation asking to see the child's answers."
           />
         </ScrollFigure>
