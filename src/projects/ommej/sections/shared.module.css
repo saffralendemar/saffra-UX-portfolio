@@ -71,3 +71,94 @@
     font-size: var(--text-md);
   }
 }
+
+/* process/card, discover/card, define/card — gradient-section-card, radius-3xl, padding 80 */
+.sectionCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-9);
+  padding: var(--space-10);
+  box-sizing: border-box;
+  border-radius: var(--radius-3xl);
+  background: var(--gradient-section-card);
+}
+
+/* Text column + Callout, space-between (discover/usage, synthesis/row …) */
+.textRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-6);
+}
+
+.textRow > :first-child {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  max-width: 700px;
+}
+
+.textRow > aside {
+  flex: 0 0 308px;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  max-width: 700px;
+}
+
+.tagList {
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.eyebrowRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+@media (max-width: 1023px) {
+  .sectionCard {
+    padding: var(--space-8);
+  }
+
+  .textRow {
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  .textRow > aside {
+    flex-basis: auto;
+    max-width: 480px;
+  }
+}
+
+@media (max-width: 767px) {
+  .sectionCard {
+    gap: var(--space-8);
+    padding: var(--space-6) var(--space-5);
+    border-radius: var(--radius-2xl);
+  }
+}
+
+/* Below desktop widths the content keeps --scroll-min-width and the scroller takes over. */
+.scrollContent {
+  min-width: 0;
+}
+
+@media (max-width: 1023px) {
+  .scrollContent {
+    min-width: var(--scroll-min-width, 720px);
+  }
+}

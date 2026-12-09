@@ -7,6 +7,9 @@ import Hero from './sections/Hero';
 import ProjectFeature from './sections/ProjectFeature';
 import Challenge from './sections/Challenge';
 import Solution from './sections/Solution';
+import Process from './sections/Process';
+import Discover from './sections/Discover';
+import Define from './sections/Define';
 import styles from './CaseStudy.module.css';
 
 const theme = { accent: '#b0b6f7', highlight: 'var(--color-brand)', background: 'var(--color-bg-page)' };
@@ -17,6 +20,9 @@ function AShorterWayIn() {
       <ProjectFeature />
       <Challenge />
       <Solution />
+      <Process />
+      <Discover />
+      <Define />
     </div>
   );
 }
