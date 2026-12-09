@@ -25,19 +25,19 @@
   max-width: calc(100% - 2 * var(--page-gutter));
   padding: var(--space-3);
   box-sizing: border-box;
-  border-radius: var(--radius-lg);
-  background: #f8f8f8;
+  border-radius: var(--radius-pill);
+  background: var(--color-bg-subtle);
 }
 
 .tab {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 45px;
-  padding: 9px 18px;
+  height: var(--button-sm-height);
+  padding: var(--button-sm-padding);
   box-sizing: border-box;
   border: 0;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-pill);
   background: transparent;
   color: var(--color-ink);
   font-family: var(--font-display);
@@ -46,11 +46,13 @@
   line-height: var(--leading-normal);
   text-align: center;
   white-space: nowrap;
-  transition: background-color 0.15s var(--ease);
+  transition: background-color var(--duration-fast) var(--ease);
 }
 
 .tab[aria-selected='true'] {
-  background: var(--case-accent);
+  background: var(--black-gradient);
+  color: var(--color-ink-inverse);
+  font-weight: var(--weight-semibold);
 }
 
 .panel {
@@ -83,16 +85,16 @@
 
 .comingTitle {
   margin: 0;
-  color: #1a1a1a;
+  color: var(--color-ink);
   font-family: var(--font-display);
   font-weight: var(--weight-medium);
-  font-size: 32px;
+  font-size: var(--text-stat);
   text-align: center;
 }
 
 .comingBody {
   margin: 0;
-  color: #666666;
+  color: var(--color-ink-soft);
   font-family: var(--font-body);
   font-weight: var(--weight-regular);
   font-size: var(--text-md);
