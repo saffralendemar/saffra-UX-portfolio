@@ -114,7 +114,7 @@
   color: var(--color-ink);
   font-family: var(--font-body);
   font-weight: var(--weight-regular);
-  font-size: var(--text-md);
+  font-size: var(--text-body);
   line-height: var(--leading-relaxed);
 }
 
