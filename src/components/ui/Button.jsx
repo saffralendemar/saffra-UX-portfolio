@@ -4,9 +4,11 @@ import styles from './Button.module.css';
 /**
  * Button — renders a router <Link> (`to`), an anchor (`href`) or a <button>.
  *
- * variant:
- *  - "soft"   translucent black soft-light fill on a coloured background (hero / project cards)
- *  - "solid"  opaque fill; colour via `color` (defaults to --color-button-dark)
+ * variant (matches the Figma Button component):
+ *  - "solid"      Figma "primary": opaque pill; colour via `color` (defaults to --color-button-dark)
+ *  - "secondary"  Figma "secondary": case-accent pill with a dark label
+ *  - "link"       Figma "text-link": no fill, link colour
+ *  - "soft"       translucent black soft-light fill on a coloured background (hero / project cards)
  * size: "md" (18px label) | "sm" (14px label, 45px tall — header / inline actions)
  *
  * Without `to`, `href` or `onClick` it renders a non-interactive <span> with the same

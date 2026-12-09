@@ -1,18 +1,18 @@
 .button {
   --button-bg: var(--color-button-dark);
-  --button-ink: #ffffff;
+  --button-ink: var(--color-ink-inverse);
   position: relative;
   display: inline-flex;
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: var(--space-icon-gap);
   border: 0;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-pill);
   background: var(--button-bg);
   color: var(--button-ink);
   font-family: var(--font-display);
-  font-weight: var(--weight-regular);
+  font-weight: var(--weight-medium);
   line-height: var(--leading-normal);
   text-align: center;
   white-space: nowrap;
@@ -57,8 +57,8 @@
 }
 
 .sm {
-  height: 45px;
-  padding: 9px 18px;
+  height: var(--button-sm-height);
+  padding: var(--button-sm-padding);
   font-size: var(--text-sm);
   box-sizing: border-box;
 }
@@ -71,11 +71,37 @@
   background: transparent;
 }
 
+/* Figma Button Type=secondary: case-accent pill, SemiBold label. */
+.secondary {
+  --button-bg: var(--case-accent, var(--color-bg-tint));
+  --button-ink: var(--color-ink);
+  background: var(--button-bg);
+  font-weight: var(--weight-semibold);
+}
+
+/* Figma Button Type=text-link: no fill, link colour, SemiBold label. */
+.link {
+  --button-ink: var(--color-link);
+  height: auto;
+  padding: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  font-weight: var(--weight-semibold);
+}
+
+.link::after {
+  display: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
 .softFill {
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background-color: #000000;
+  background-color: var(--color-ink);
   mix-blend-mode: soft-light;
   pointer-events: none;
 }
