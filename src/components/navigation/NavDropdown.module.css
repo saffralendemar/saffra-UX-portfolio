@@ -1,0 +1,181 @@
+/*
+ * Nav dropdown. Open: the panel fades in and its items slide up 8px with the spring easing.
+ * Close: a quicker fade with no slide (the transform reset waits until the fade has finished).
+ */
+.root {
+  position: relative;
+}
+
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--header-ink, var(--color-ink));
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-label);
+  line-height: var(--leading-normal);
+  white-space: nowrap;
+  transition: opacity var(--duration-fast) var(--ease);
+}
+
+.trigger:hover {
+  opacity: 0.6;
+}
+
+/* While its panel is open the trigger dims slightly. */
+.root[data-open] .trigger {
+  opacity: 0.7;
+}
+
+.chevron {
+  width: var(--space-3);
+  height: var(--space-3);
+  flex-shrink: 0;
+  transition: transform var(--duration-base) var(--ease-spring);
+}
+
+.root[data-open] .chevron {
+  transform: rotate(180deg);
+}
+
+.panel {
+  position: absolute;
+  top: calc(100% + var(--space-5));
+  left: 50%;
+  z-index: 1;
+  width: var(--column-aside);
+  padding: var(--space-2);
+  box-sizing: border-box;
+  border-radius: var(--radius-lg);
+  background: var(--color-bg);
+  box-shadow: var(--shadow-card-hover);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-50%);
+  transition:
+    opacity var(--duration-fast) var(--ease),
+    visibility 0s linear var(--duration-fast);
+}
+
+/* Invisible bridge over the gap between trigger and panel, so hover isn't lost on the way. */
+.panel::before {
+  content: '';
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  height: var(--space-5);
+}
+
+.root[data-open] .panel {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity var(--duration-slow) var(--ease),
+    visibility 0s;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entry {
+  transform: translateY(var(--space-2));
+  transition: transform 0s linear var(--duration-fast);
+}
+
+.root[data-open] .entry {
+  transform: none;
+  transition: transform var(--duration-slow) var(--ease-spring);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: background-color var(--duration-fast) var(--ease);
+}
+
+.item:hover,
+.item:focus-visible {
+  background-color: var(--color-tag-bg);
+  color: var(--color-ink);
+}
+
+.item:focus-visible {
+  outline-offset: 0;
+}
+
+.icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: var(--space-6);
+  height: var(--space-6);
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-muted);
+}
+
+.icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+}
+
+.description {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  line-height: var(--leading-normal);
+  color: var(--color-ink-muted);
+}
+
+/* Reduced motion: no spring, no slide; the panel just fades. */
+@media (prefers-reduced-motion: reduce) {
+  .chevron,
+  .entry,
+  .root[data-open] .entry {
+    transition: none !important;
+  }
+
+  .entry {
+    transform: none;
+  }
+
+  .panel,
+  .root[data-open] .panel {
+    transition-duration: var(--duration-fast), 0s !important;
+  }
+
+  .panel {
+    transition-delay: 0s, var(--duration-fast) !important;
+  }
+}
