@@ -1,5 +1,6 @@
 .card {
   gap: var(--space-10);
+  background: var(--color-bg-subtle);
 }
 
 /* process/steps-row — centred, with room below for the loops */

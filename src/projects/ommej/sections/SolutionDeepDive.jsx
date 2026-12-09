@@ -5,7 +5,7 @@ import styles from './SolutionDeepDive.module.css';
 
 const SHIPPED = [
   'Flexible QR invitation to the web',
-  'Short onboarding, profile later',
+  'Short onboarding',
   'From 15 to 7 clicks to the invitation',
   'Differentiating sign-up and log-in',
   'Improved mail and sms invitation',
@@ -102,11 +102,11 @@ export default function SolutionDeepDive() {
           </article>
 
           <article className={styles.feature}>
-            <FeatureText title="Short onboarding, profile later">
+            <FeatureText title="Short onboarding">
               Usage data showed that many children who clicked the invitation never finished creating an account. So I
               added three short onboarding screens that explain what Ommej is and why it helps. The budget allowed only
               one flow for both invited and self-referred children, so I chose a middle way: copy that balances both
-              groups’ needs and an optional video that gives invited children more context.
+              groups’ needs and an optional video that gives invited children more context connected to social service.
             </FeatureText>
             <Shot
               src="/images/ommej/onboarding-screens.webp"
