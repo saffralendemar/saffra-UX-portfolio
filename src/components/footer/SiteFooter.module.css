@@ -95,3 +95,14 @@
     align-items: center;
   }
 }
+
+/* Phones: line the footer content up with the header bar. */
+@media (max-width: 767px) {
+  .footer {
+    padding-inline: var(--space-4);
+  }
+
+  .inner {
+    padding-inline: var(--space-4);
+  }
+}
