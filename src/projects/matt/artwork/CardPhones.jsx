@@ -220,7 +220,7 @@ function Container10() {
 function Heading1() {
   return (
     <div className="absolute h-[7.18px] left-[4.1px] top-[9.23px] w-[92.795px]" data-name="Heading 2">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[500] font-medium leading-[7.181px] left-0 not-italic text-[5.13px] text-black top-[-0.03px] tracking-[-0.1152px] whitespace-nowrap">Nearby Places</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[500] font-medium leading-[7.181px] left-0 not-italic text-[5.13px] text-black top-[-0.03px] tracking-[-0.1152px] whitespace-nowrap">Nearby Places</p>
     </div>
   );
 }
@@ -251,7 +251,7 @@ function Container13() {
 function Heading2() {
   return (
     <div className="absolute h-[6.926px] left-0 top-0 w-[26.252px]" data-name="Heading 3">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[500] font-medium leading-[6.925px] left-0 not-italic text-[4.617px] text-black top-[0.14px] tracking-[-0.1127px] whitespace-nowrap">Central Cafe</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[500] font-medium leading-[6.925px] left-0 not-italic text-[4.617px] text-black top-[0.14px] tracking-[-0.1127px] whitespace-nowrap">Central Cafe</p>
     </div>
   );
 }
@@ -259,7 +259,7 @@ function Heading2() {
 function Paragraph() {
   return (
     <div className="absolute h-[5.128px] left-0 top-[6.93px] w-[26.252px]" data-name="Paragraph">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[5.13px] left-0 not-italic text-[#6a7282] text-[3.591px] top-[0.07px] tracking-[-0.0386px] whitespace-nowrap">{`Food & Drink`}</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[5.13px] left-0 not-italic text-[#6a7282] text-[3.591px] top-[0.07px] tracking-[-0.0386px] whitespace-nowrap">{`Food & Drink`}</p>
     </div>
   );
 }
@@ -279,7 +279,7 @@ function Text1() {
   return (
     <div className="h-[4.103px] relative shrink-0 w-[9.743px]" data-name="Text">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[4.104px] left-0 not-italic text-[#6a7282] text-[3.078px] top-[0.16px] whitespace-nowrap">0.2 km</p>
+        <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[4.104px] left-0 not-italic text-[#6a7282] text-[3.078px] top-[0.16px] whitespace-nowrap">0.2 km</p>
       </div>
     </div>
   );
@@ -300,7 +300,7 @@ function Text2() {
   return (
     <div className="bg-[#dcfce7] h-[6.153px] relative rounded-[1.026px] shrink-0 w-[23.195px]" data-name="Text">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[4.104px] left-[2.05px] not-italic text-[#008236] text-[3.078px] top-[1.19px] whitespace-nowrap">✓ Accessible</p>
+        <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[4.104px] left-[2.05px] not-italic text-[#008236] text-[3.078px] top-[1.19px] whitespace-nowrap">✓ Accessible</p>
       </div>
     </div>
   );
@@ -310,7 +310,7 @@ function Text3() {
   return (
     <div className="bg-[#fce7f3] h-[6.153px] relative rounded-[1.026px] shrink-0 w-[19.227px]" data-name="Text">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[4.104px] left-[2.05px] not-italic text-[#ff1493] text-[3.078px] top-[1.19px] whitespace-nowrap">★ Verified</p>
+        <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[4.104px] left-[2.05px] not-italic text-[#ff1493] text-[3.078px] top-[1.19px] whitespace-nowrap">★ Verified</p>
       </div>
     </div>
   );
@@ -373,7 +373,7 @@ function Container19() {
 function Heading3() {
   return (
     <div className="h-[6.926px] relative shrink-0 w-full" data-name="Heading 3">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[500] font-medium leading-[6.925px] left-0 not-italic text-[4.617px] text-black top-[0.14px] tracking-[-0.1127px] whitespace-nowrap">City Library</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[500] font-medium leading-[6.925px] left-0 not-italic text-[4.617px] text-black top-[0.14px] tracking-[-0.1127px] whitespace-nowrap">City Library</p>
     </div>
   );
 }
@@ -381,7 +381,7 @@ function Heading3() {
 function Paragraph1() {
   return (
     <div className="h-[5.128px] relative shrink-0 w-full" data-name="Paragraph">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[5.13px] left-0 not-italic text-[#6a7282] text-[3.591px] top-[0.07px] tracking-[-0.0386px] whitespace-nowrap">Public Facilities</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[5.13px] left-0 not-italic text-[#6a7282] text-[3.591px] top-[0.07px] tracking-[-0.0386px] whitespace-nowrap">Public Facilities</p>
     </div>
   );
 }
@@ -401,7 +401,7 @@ function Text4() {
   return (
     <div className="h-[4.103px] relative shrink-0 w-[9.75px]" data-name="Text">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[4.104px] left-0 not-italic text-[#6a7282] text-[3.078px] top-[0.16px] whitespace-nowrap">0.5 km</p>
+        <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[4.104px] left-0 not-italic text-[#6a7282] text-[3.078px] top-[0.16px] whitespace-nowrap">0.5 km</p>
       </div>
     </div>
   );
@@ -422,7 +422,7 @@ function Text5() {
   return (
     <div className="bg-[#dcfce7] h-[6.153px] relative rounded-[1.026px] shrink-0 w-[23.195px]" data-name="Text">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[4.104px] left-[2.05px] not-italic text-[#008236] text-[3.078px] top-[1.19px] whitespace-nowrap">✓ Accessible</p>
+        <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[4.104px] left-[2.05px] not-italic text-[#008236] text-[3.078px] top-[1.19px] whitespace-nowrap">✓ Accessible</p>
       </div>
     </div>
   );
@@ -484,7 +484,7 @@ function Container25() {
 function Heading4() {
   return (
     <div className="h-[6.926px] relative shrink-0 w-full" data-name="Heading 3">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[500] font-medium leading-[6.925px] left-0 not-italic text-[4.617px] text-black top-[0.14px] tracking-[-0.1127px] whitespace-nowrap">Green Park</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[500] font-medium leading-[6.925px] left-0 not-italic text-[4.617px] text-black top-[0.14px] tracking-[-0.1127px] whitespace-nowrap">Green Park</p>
     </div>
   );
 }
@@ -492,7 +492,7 @@ function Heading4() {
 function Paragraph2() {
   return (
     <div className="h-[5.128px] relative shrink-0 w-full" data-name="Paragraph">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[5.13px] left-0 not-italic text-[#6a7282] text-[3.591px] top-[0.07px] tracking-[-0.0386px] whitespace-nowrap">{`Leisure & Culture`}</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[5.13px] left-0 not-italic text-[#6a7282] text-[3.591px] top-[0.07px] tracking-[-0.0386px] whitespace-nowrap">{`Leisure & Culture`}</p>
     </div>
   );
 }
@@ -512,7 +512,7 @@ function Text6() {
   return (
     <div className="h-[4.103px] relative shrink-0 w-[9.806px]" data-name="Text">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[4.104px] left-0 not-italic text-[#6a7282] text-[3.078px] top-[0.16px] whitespace-nowrap">0.8 km</p>
+        <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[4.104px] left-0 not-italic text-[#6a7282] text-[3.078px] top-[0.16px] whitespace-nowrap">0.8 km</p>
       </div>
     </div>
   );
@@ -533,7 +533,7 @@ function Text7() {
   return (
     <div className="bg-[#dcfce7] h-[6.153px] relative rounded-[1.026px] shrink-0 w-[23.195px]" data-name="Text">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[4.104px] left-[2.05px] not-italic text-[#008236] text-[3.078px] top-[1.19px] whitespace-nowrap">✓ Accessible</p>
+        <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[4.104px] left-[2.05px] not-italic text-[#008236] text-[3.078px] top-[1.19px] whitespace-nowrap">✓ Accessible</p>
       </div>
     </div>
   );
@@ -543,7 +543,7 @@ function Text8() {
   return (
     <div className="bg-[#fce7f3] h-[6.153px] relative rounded-[1.026px] shrink-0 w-[19.227px]" data-name="Text">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[4.104px] left-[2.05px] not-italic text-[#ff1493] text-[3.078px] top-[1.19px] whitespace-nowrap">★ Verified</p>
+        <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[4.104px] left-[2.05px] not-italic text-[#ff1493] text-[3.078px] top-[1.19px] whitespace-nowrap">★ Verified</p>
       </div>
     </div>
   );
@@ -616,7 +616,7 @@ function Icon3() {
 function Paragraph3() {
   return (
     <div className="absolute h-[6.153px] left-0 top-[14.36px] w-[64.787px]" data-name="Paragraph">
-      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[6.155px] left-[32.73px] not-italic text-[#99a1af] text-[4.104px] text-center top-[-0.12px] tracking-[-0.0801px] whitespace-nowrap">Interactive Map View</p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[6.155px] left-[32.73px] not-italic text-[#99a1af] text-[4.104px] text-center top-[-0.12px] tracking-[-0.0801px] whitespace-nowrap">Interactive Map View</p>
     </div>
   );
 }
@@ -624,7 +624,7 @@ function Paragraph3() {
 function Paragraph4() {
   return (
     <div className="absolute h-[5.128px] left-0 top-[20.51px] w-[64.787px]" data-name="Paragraph">
-      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[5.13px] left-[32.5px] not-italic text-[#99a1af] text-[3.591px] text-center top-[0.07px] tracking-[-0.0386px] whitespace-nowrap">(Would show actual map in production)</p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[5.13px] left-[32.5px] not-italic text-[#99a1af] text-[3.591px] text-center top-[0.07px] tracking-[-0.0386px] whitespace-nowrap">(Would show actual map in production)</p>
     </div>
   );
 }
@@ -736,7 +736,7 @@ function TextInput() {
   return (
     <div className="absolute bg-white h-[12.633px] left-0 rounded-[3.591px] top-0 w-[92.795px]" data-name="Text Input">
       <div className="content-stretch flex items-center overflow-clip pl-[10.259px] pr-[4.104px] py-[3.078px] relative rounded-[inherit] size-full">
-        <p className="[word-break:break-word] font-['Inter',sans-serif] font-[400] font-normal leading-[normal] not-italic relative shrink-0 text-[4.104px] text-[rgba(10,10,10,0.5)] tracking-[-0.0801px] whitespace-nowrap">Search accessible places...</p>
+        <p className="[word-break:break-word] font-['Poppins',sans-serif] font-[400] font-normal leading-[normal] not-italic relative shrink-0 text-[4.104px] text-[rgba(10,10,10,0.5)] tracking-[-0.0801px] whitespace-nowrap">Search accessible places...</p>
       </div>
       <div aria-hidden className="absolute border-[#e5e7eb] border-[0.162px] border-solid inset-0 pointer-events-none rounded-[3.591px] shadow-[0px_2.565px_3.847px_-0.769px_rgba(0,0,0,0.1),0px_1.026px_1.539px_-1.026px_rgba(0,0,0,0.1)]" />
     </div>
@@ -785,7 +785,7 @@ function Heading() {
   return (
     <div className="h-[8.205px] relative shrink-0 w-[12.529px]" data-name="Heading 1">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[500] font-medium leading-[8.207px] left-0 not-italic text-[6.155px] text-black top-[-0.19px] tracking-[0.018px] whitespace-nowrap">Matt</p>
+        <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[500] font-medium leading-[8.207px] left-0 not-italic text-[6.155px] text-black top-[-0.19px] tracking-[0.018px] whitespace-nowrap">Matt</p>
       </div>
     </div>
   );
@@ -1115,7 +1115,7 @@ function Container40() {
 function Heading5() {
   return (
     <div className="absolute content-stretch flex h-[9.233px] items-start left-0 top-[22.57px] w-[88.69px]" data-name="Heading 1">
-      <p className="[word-break:break-word] flex-[1_0_0] font-['Inter',sans-serif] font-[500] font-medium leading-[9.233px] min-w-px not-italic relative text-[7.694px] text-black text-center tracking-[0.1014px]">A quick question...</p>
+      <p className="[word-break:break-word] flex-[1_0_0] font-['Poppins',sans-serif] font-[500] font-medium leading-[9.233px] min-w-px not-italic relative text-[7.694px] text-black text-center tracking-[0.1014px]">A quick question...</p>
     </div>
   );
 }
@@ -1123,7 +1123,7 @@ function Heading5() {
 function Paragraph5() {
   return (
     <div className="absolute h-[6.153px] left-0 top-[33.85px] w-[88.69px]" data-name="Paragraph">
-      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[6.155px] left-[44.53px] not-italic text-[#4a5565] text-[4.104px] text-center top-[-0.12px] tracking-[-0.0801px] whitespace-nowrap">This helps us show you verified information</p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[6.155px] left-[44.53px] not-italic text-[#4a5565] text-[4.104px] text-center top-[-0.12px] tracking-[-0.0801px] whitespace-nowrap">This helps us show you verified information</p>
     </div>
   );
 }
@@ -1141,7 +1141,7 @@ function Container39() {
 function Heading6() {
   return (
     <div className="absolute h-[7.18px] left-0 top-0 w-[88.69px]" data-name="Heading 2">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[500] font-medium leading-[7.181px] left-0 not-italic text-[5.13px] text-black top-[-0.03px] tracking-[-0.1152px] whitespace-nowrap">Are you a wheelchair user?</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[500] font-medium leading-[7.181px] left-0 not-italic text-[5.13px] text-black top-[-0.03px] tracking-[-0.1152px] whitespace-nowrap">Are you a wheelchair user?</p>
     </div>
   );
 }
@@ -1149,7 +1149,7 @@ function Heading6() {
 function Paragraph6() {
   return (
     <div className="absolute h-[6.153px] left-[4.1px] top-[4.1px] w-[79.51px]" data-name="Paragraph">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[500] font-medium leading-[6.155px] left-0 not-italic text-[4.104px] text-black top-[-0.12px] tracking-[-0.0801px] whitespace-nowrap">Yes</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[500] font-medium leading-[6.155px] left-0 not-italic text-[4.104px] text-black top-[-0.12px] tracking-[-0.0801px] whitespace-nowrap">Yes</p>
     </div>
   );
 }
@@ -1165,7 +1165,7 @@ function Button4() {
 function Paragraph7() {
   return (
     <div className="absolute h-[6.153px] left-[4.1px] top-[4.1px] w-[79.51px]" data-name="Paragraph">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[500] font-medium leading-[6.155px] left-0 not-italic text-[4.104px] text-black top-[-0.12px] tracking-[-0.0801px] whitespace-nowrap">Partly</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[500] font-medium leading-[6.155px] left-0 not-italic text-[4.104px] text-black top-[-0.12px] tracking-[-0.0801px] whitespace-nowrap">Partly</p>
     </div>
   );
 }
@@ -1181,7 +1181,7 @@ function Button5() {
 function Paragraph8() {
   return (
     <div className="absolute h-[6.153px] left-[4.1px] top-[4.1px] w-[79.51px]" data-name="Paragraph">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[500] font-medium leading-[6.155px] left-0 not-italic text-[4.104px] text-black top-[-0.12px] tracking-[-0.0801px] whitespace-nowrap">No</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[500] font-medium leading-[6.155px] left-0 not-italic text-[4.104px] text-black top-[-0.12px] tracking-[-0.0801px] whitespace-nowrap">No</p>
     </div>
   );
 }
@@ -1197,7 +1197,7 @@ function Button6() {
 function Paragraph9() {
   return (
     <div className="h-[15.383px] relative shrink-0 w-full" data-name="Paragraph">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[0] left-0 not-italic text-[#ff1493] text-[3.591px] top-[0.07px] tracking-[-0.0386px] w-[79.765px]">
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[0] left-0 not-italic text-[#ff1493] text-[3.591px] top-[0.07px] tracking-[-0.0386px] w-[79.765px]">
         <span className="leading-[5.13px]">★</span>
         <span className="leading-[5.13px] text-[#364153]">{` Your answer helps us determine if you can add "Verified by wheelchair user" tags to places you review.`}</span>
       </p>
@@ -1480,7 +1480,7 @@ function Button7() {
 function Heading7() {
   return (
     <div className="content-stretch flex h-[9.166px] items-start relative shrink-0 w-full" data-name="Heading 1">
-      <p className="[word-break:break-word] flex-[1_0_0] font-['Inter',sans-serif] font-[500] font-medium leading-[9.166px] min-w-px not-italic relative text-[7.639px] text-black tracking-[0.1007px]">Become a Contributor</p>
+      <p className="[word-break:break-word] flex-[1_0_0] font-['Poppins',sans-serif] font-[500] font-medium leading-[9.166px] min-w-px not-italic relative text-[7.639px] text-black tracking-[0.1007px]">Become a Contributor</p>
     </div>
   );
 }
@@ -1488,7 +1488,7 @@ function Heading7() {
 function Paragraph10() {
   return (
     <div className="h-[12.216px] relative shrink-0 w-full" data-name="Paragraph">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[6.111px] left-0 not-italic text-[#4a5565] text-[4.074px] top-[-0.12px] tracking-[-0.0796px] w-[85.044px]">Help build a comprehensive database to make the world more accessible for everyone</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[6.111px] left-0 not-italic text-[#4a5565] text-[4.074px] top-[-0.12px] tracking-[-0.0796px] w-[85.044px]">Help build a comprehensive database to make the world more accessible for everyone</p>
     </div>
   );
 }
@@ -1505,7 +1505,7 @@ function Container45() {
 function Heading8() {
   return (
     <div className="h-[7.128px] relative shrink-0 w-full" data-name="Heading 2">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[500] font-medium leading-[7.129px] left-0 not-italic text-[5.092px] text-black top-[-0.03px] tracking-[-0.1144px] whitespace-nowrap">Free for Contributors</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[500] font-medium leading-[7.129px] left-0 not-italic text-[5.092px] text-black top-[-0.03px] tracking-[-0.1144px] whitespace-nowrap">Free for Contributors</p>
     </div>
   );
 }
@@ -1513,7 +1513,7 @@ function Heading8() {
 function Paragraph11() {
   return (
     <div className="h-[18.324px] relative shrink-0 w-full" data-name="Paragraph">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[6.111px] left-0 not-italic text-[#364153] text-[4.074px] top-[-0.12px] tracking-[-0.0796px] w-[71.549px]">Add or update at least 12 places per month to enjoy premium features at no cost.</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[6.111px] left-0 not-italic text-[#364153] text-[4.074px] top-[-0.12px] tracking-[-0.0796px] w-[71.549px]">Add or update at least 12 places per month to enjoy premium features at no cost.</p>
     </div>
   );
 }
@@ -1535,7 +1535,7 @@ function Text9() {
   return (
     <div className="h-[6.108px] relative shrink-0 w-[52.895px]" data-name="Text">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[6.111px] left-0 not-italic text-[#ff1493] text-[4.074px] top-[-0.12px] tracking-[-0.0796px] whitespace-nowrap">Earn badges and recognition</p>
+        <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[6.111px] left-0 not-italic text-[#ff1493] text-[4.074px] top-[-0.12px] tracking-[-0.0796px] whitespace-nowrap">Earn badges and recognition</p>
       </div>
     </div>
   );
@@ -1566,7 +1566,7 @@ function Container47() {
 function Heading9() {
   return (
     <div className="h-[6.876px] relative shrink-0 w-full" data-name="Heading 3">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[500] font-medium leading-[6.875px] left-0 not-italic text-[4.583px] text-black top-[0.14px] tracking-[-0.1119px] whitespace-nowrap">{`What You'll Do`}</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[500] font-medium leading-[6.875px] left-0 not-italic text-[4.583px] text-black top-[0.14px] tracking-[-0.1119px] whitespace-nowrap">{`What You'll Do`}</p>
     </div>
   );
 }
@@ -1599,7 +1599,7 @@ function Container51() {
 function Heading10() {
   return (
     <div className="h-[6.108px] relative shrink-0 w-full" data-name="Heading 4">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[500] font-medium leading-[6.111px] left-0 not-italic text-[4.074px] text-black top-[-0.12px] tracking-[-0.0796px] whitespace-nowrap">Add New Places</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[500] font-medium leading-[6.111px] left-0 not-italic text-[4.074px] text-black top-[-0.12px] tracking-[-0.0796px] whitespace-nowrap">Add New Places</p>
     </div>
   );
 }
@@ -1607,7 +1607,7 @@ function Heading10() {
 function Paragraph12() {
   return (
     <div className="h-[10.181px] relative shrink-0 w-full" data-name="Paragraph">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[5.092px] left-0 not-italic text-[#4a5565] text-[3.565px] top-[0.07px] tracking-[-0.0383px] w-[72.568px]">Share accessibility details about venues you visit</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[5.092px] left-0 not-italic text-[#4a5565] text-[3.565px] top-[0.07px] tracking-[-0.0383px] w-[72.568px]">Share accessibility details about venues you visit</p>
     </div>
   );
 }
@@ -1657,7 +1657,7 @@ function Container54() {
 function Heading11() {
   return (
     <div className="h-[6.108px] relative shrink-0 w-full" data-name="Heading 4">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[500] font-medium leading-[6.111px] left-0 not-italic text-[4.074px] text-black top-[-0.12px] tracking-[-0.0796px] whitespace-nowrap">Update Places</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[500] font-medium leading-[6.111px] left-0 not-italic text-[4.074px] text-black top-[-0.12px] tracking-[-0.0796px] whitespace-nowrap">Update Places</p>
     </div>
   );
 }
@@ -1665,7 +1665,7 @@ function Heading11() {
 function Paragraph13() {
   return (
     <div className="h-[10.181px] relative shrink-0 w-full" data-name="Paragraph">
-      <p className="[word-break:break-word] absolute font-['Inter',sans-serif] font-[400] font-normal leading-[5.092px] left-0 not-italic text-[#4a5565] text-[3.565px] top-[0.07px] tracking-[-0.0383px] w-[71.04px]">Some POIs are verified by wheelchair users for extra reliability</p>
+      <p className="[word-break:break-word] absolute font-['Poppins',sans-serif] font-[400] font-normal leading-[5.092px] left-0 not-italic text-[#4a5565] text-[3.565px] top-[0.07px] tracking-[-0.0383px] w-[71.04px]">Some POIs are verified by wheelchair users for extra reliability</p>
     </div>
   );
 }

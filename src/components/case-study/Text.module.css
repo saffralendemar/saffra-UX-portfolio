@@ -11,7 +11,7 @@
   margin: 0;
   color: var(--color-ink);
   font-family: var(--font-display);
-  font-weight: var(--weight-medium);
+  font-weight: var(--weight-semibold);
   font-size: var(--text-md);
   line-height: var(--leading-tight);
   text-transform: uppercase;
@@ -35,7 +35,7 @@
   color: var(--color-ink);
   font-family: var(--font-body);
   font-weight: var(--weight-regular);
-  font-size: var(--text-md);
+  font-size: var(--text-body);
   line-height: var(--leading-relaxed);
   word-break: break-word;
 }
@@ -58,7 +58,7 @@
   color: var(--color-ink);
   font-family: var(--font-body);
   font-weight: var(--weight-regular);
-  font-size: var(--text-md);
+  font-size: var(--text-body);
   line-height: var(--leading-relaxed);
   list-style: disc;
 }
@@ -99,6 +99,6 @@
 
 @media (max-width: 767px) {
   .calloutText {
-    font-size: 24px;
+    font-size: var(--text-card);
   }
 }

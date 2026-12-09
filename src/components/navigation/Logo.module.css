@@ -48,12 +48,6 @@
   display: block;
 }
 
-.divider {
-  width: 0;
-  height: 31px;
-  border-left: 1.23px solid currentColor;
-}
-
 .name {
   font-family: var(--font-display);
   font-weight: var(--weight-medium);

@@ -51,3 +51,50 @@
   font-size: var(--text-md);
   line-height: var(--leading-relaxed);
 }
+
+/* Figma Tag component (tone given by name). */
+.named {
+  gap: var(--space-2);
+  padding: var(--tag-padding);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-sm);
+  line-height: var(--leading-card);
+}
+
+.tone-brand {
+  --tag-bg: var(--color-brand);
+  --tag-ink: var(--color-ink-inverse);
+}
+
+.tone-neutral {
+  --tag-bg: var(--color-ink-muted);
+  --tag-ink: var(--color-ink-inverse);
+}
+
+.tone-accent-soft {
+  --tag-bg: var(--case-accent, var(--color-bg-tint));
+  --tag-ink: var(--color-button-dark);
+}
+
+.tone-phase {
+  --tag-bg: var(--case-accent-soft, var(--color-bg-tint));
+  --tag-ink: var(--color-button-dark);
+  padding: var(--space-2) var(--space-3);
+}
+
+.tone-status {
+  --tag-bg: var(--color-bg);
+  --tag-ink: var(--color-status-ink);
+  font-size: var(--text-xs);
+  line-height: var(--leading-normal);
+}
+
+.dot {
+  position: relative;
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-brand);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-brand) 30%, transparent);
+}

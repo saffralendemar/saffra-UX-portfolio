@@ -5,9 +5,9 @@
   min-height: 522px;
   padding: 36.488px;
   box-sizing: border-box;
-  border-radius: 20.831px;
+  border-radius: var(--radius-xl);
   background-image: var(--gradient-persona-card);
-  color: #ffffff;
+  color: var(--color-ink-inverse);
 }
 
 .header {

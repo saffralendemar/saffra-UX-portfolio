@@ -15,3 +15,4 @@ export { default as CtaBlock } from './CtaBlock';
 export { SectionTitle, Eyebrow, SubHeading, Paragraph, Highlight, BulletList, Callout, TextBlock, Stack } from './Text';
 export { default as InfoCard } from './InfoCard';
 export { default as Bleed } from './Bleed';
+export { default as StatCard } from './StatCard';

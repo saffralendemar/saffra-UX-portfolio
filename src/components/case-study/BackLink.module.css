@@ -15,16 +15,16 @@
 }
 
 .light {
-  background: #f8f8f8;
+  background: var(--color-bg-tile);
   color: var(--color-ink);
 }
 
 .overlay {
-  color: #ffffff;
+  color: var(--color-ink-inverse);
 }
 
 .overlay:hover {
-  color: #ffffff;
+  color: var(--color-ink-inverse);
 }
 
 .overlayFill {

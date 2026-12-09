@@ -1,5 +1,6 @@
+/* Figma Footer: same bar as the header (padding, min height), radius-xl. */
 .footer {
-  border-top: 1px solid var(--color-border);
+  padding: var(--space-4) var(--page-gutter);
   background: var(--color-bg);
 }
 
@@ -9,25 +10,78 @@
   align-items: flex-start;
   justify-content: space-between;
   gap: var(--space-4);
-  max-width: var(--page-max-width);
+  max-width: var(--panel-width);
+  min-height: 69px;
   margin: 0 auto;
-  padding: var(--space-6) var(--page-gutter);
+  padding: var(--space-3) 14px var(--space-3) 20px;
   box-sizing: border-box;
+  border-radius: var(--radius-xl);
 }
 
-.meta {
+.identity,
+.actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-4);
-  color: var(--color-ink-muted);
 }
 
-.owner {
+.identity {
+  gap: var(--space-5);
+}
+
+.actions {
+  gap: var(--space-4) var(--space-9);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-md);
+  line-height: var(--leading-normal);
+  white-space: nowrap;
+}
+
+.copyright,
+.link,
+.social {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-label);
+  line-height: var(--leading-normal);
+  white-space: nowrap;
+}
+
+.copyright {
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  margin: 0;
+  color: var(--color-ink-muted);
+}
+
+.link {
+  color: var(--color-ink-muted);
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--color-ink);
+}
+
+.social {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--color-ink);
+  text-decoration: none;
 }
 
 .mark {
@@ -35,48 +89,20 @@
   flex-shrink: 0;
 }
 
-.text,
-.cta {
-  font-family: var(--font-display);
-  font-weight: var(--weight-regular);
-  font-size: var(--text-sm);
-  line-height: var(--leading-normal);
-  white-space: nowrap;
-}
-
-.divider {
-  width: 0;
-  height: 20px;
-  border-left: 1.23px solid var(--color-ink-muted);
-}
-
-.social {
-  display: flex;
-  align-items: center;
-  gap: var(--space-4);
-  color: var(--color-ink);
-  text-decoration: none;
-}
-
-@media (min-width: 640px) {
+@media (min-width: 768px) {
   .inner {
     flex-direction: row;
     align-items: center;
   }
 }
 
-/* Phones: drop the dividers (they end up dangling at line ends when the row wraps)
-   and put the copyright line on its own row. */
-@media (max-width: 639px) {
-  .meta {
-    gap: var(--space-2) var(--space-5);
+/* Phones: line the footer content up with the header bar. */
+@media (max-width: 767px) {
+  .footer {
+    padding-inline: var(--space-4);
   }
 
-  .owner {
-    flex-basis: 100%;
-  }
-
-  .divider {
-    display: none;
+  .inner {
+    padding-inline: var(--space-4);
   }
 }

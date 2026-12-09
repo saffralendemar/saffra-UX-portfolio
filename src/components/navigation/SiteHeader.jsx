@@ -9,9 +9,9 @@ import styles from './SiteHeader.module.css';
 const HOME_SECTIONS = [anchors.projects, anchors.about];
 
 /**
- * Fixed, blurred global header. On the home page the contact button switches from
- * translucent blue to grey once the hero has scrolled away, and the nav highlights the
- * section in view. On inner pages the header uses its "scrolled" colours throughout.
+ * Fixed global header, matching the Figma Nav component: a floating pill bar that is
+ * transparent over the home hero ("Default") and white once the hero has scrolled away
+ * ("Scroll"). On inner pages it uses the "Scroll" state throughout.
  */
 export default function SiteHeader() {
   const { pathname } = useLocation();

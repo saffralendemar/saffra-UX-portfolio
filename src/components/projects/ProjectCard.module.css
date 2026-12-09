@@ -99,7 +99,7 @@
     flex-direction: row;
     align-items: flex-start;
     justify-content: space-between;
-    width: min(var(--card-content-width), calc(100% - var(--card-left) - 40px));
+    width: min(var(--card-content-width), calc(100% - var(--card-left) - var(--space-7)));
     transform: translateY(-50%);
   }
 
@@ -123,7 +123,7 @@
 
   .cta {
     position: absolute;
-    right: 40px;
-    bottom: 40px;
+    right: var(--space-7);
+    bottom: var(--space-7);
   }
 }

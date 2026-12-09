@@ -36,7 +36,6 @@ export default function Logo({ name }) {
   return (
     <>
       <Logomark />
-      <span className={styles.divider} aria-hidden="true" />
       <span className={styles.name}>{name}</span>
     </>
   );
