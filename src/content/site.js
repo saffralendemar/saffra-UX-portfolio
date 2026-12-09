@@ -1,11 +1,7 @@
 /*
- * Site-wide content. All copy is taken verbatim from the original Claude Design export.
+ * Site-wide content. Home page copy is taken from the Figma frame "Home/V3" (node 217:2913).
+ * Images live in public/images/home (exported from Figma at 2x).
  */
-import portraitHero from '../assets/images/4e91d50d59399930df72d57326437c3fc607851e.webp';
-import portraitAbout from '../assets/images/6621869cd6577a374aba2488a4cadb24b6fcddd9.webp';
-import iconDesign from '../assets/images/39b08fa25f8545f420b1757326dfb1b65791d18d.png';
-import iconHeart from '../assets/images/60325bf4d3e1ec777b03c580067b708b6cce0306.png';
-import iconSaffronBun from '../assets/images/saffronbun.svg';
 
 export const site = {
   name: 'Saffra Lendemar',
@@ -23,41 +19,116 @@ export const anchors = {
   contact: 'contact',
 };
 
+/** section/hero */
 export const homeHero = {
-  greeting: "Hello!  I'm Saffra",
-  headline: ['UX/UI Designer intertwining', 'functionality with creativity'],
+  headline: { lead: 'UX/Product Designer', rest: 'focused on designing for simplicity.' },
+  body: 'Experience in mental health and accessibility. Driven to make a real impact for those who need it the most.',
   cta: 'View projects',
   status: 'Open for work',
-  portrait: { src: portraitHero, alt: 'Saffra Lendemar', width: 300, height: 294.718 },
+  portrait: { src: '/images/home/portrait.webp', alt: 'Portrait of Saffra Lendemar, smiling', width: 332, height: 329 },
 };
 
+/** section/about */
 export const about = {
   title: 'About',
-  portrait: { src: portraitAbout, alt: 'Saffra Lendemar', width: 300, height: 302 },
-  intro:
-    'I’m a UX/UI designer, dancer and windsurfer based in Malmö. What excites me most with UX is the intersection of aesthetics, usability, and functionality - designing solutions that look good and solve real problems.',
-  pillars: [
+  lead: "I'm a product and UX/UI designer with a creative technologist edge. Focused on health and wellbeing, and on making a meaningful difference in people's lives through design.",
+  stats: [
+    { value: '2.5 yrs', label: 'Product / UX/UI Design' },
+    { value: '2 yrs', label: 'Web design' },
+    { value: '5 yrs', label: 'In startups' },
+  ],
+  tools: [
     {
-      title: 'DESIGN PRINCIPLES',
-      body: "In my design work, I believe in informed decision making and that less is often more. I'm eager to expand my design knowledge by hands-on work!",
-      icon: { src: iconDesign, alt: 'Design icon', width: 60, height: 60 },
+      title: 'Design',
+      items: [
+        { name: 'Figma', logo: 'figma' },
+        { name: 'Miro', logo: 'miro' },
+        { name: 'Affinity', logo: 'affinity' },
+        { name: 'Illustrator', logo: 'illustrator' },
+        { name: 'WordPress', logo: 'wordpress' },
+      ],
     },
     {
-      title: 'CORE BELIEFS',
-      body: 'In a world of 35 000 daily decisions, my designs strive to reduce cognitive load and ease decision-making.',
-      icon: { src: iconHeart, alt: 'Heart icon', width: 65, height: 65 },
+      title: 'Frontend',
+      items: [
+        { name: 'HTML', logo: 'html' },
+        { name: 'CSS', logo: 'css' },
+        { name: 'GitHub', logo: 'github' },
+        { name: 'Vercel', logo: 'vercel' },
+      ],
     },
     {
-      title: 'MY PASSIONS',
-      body: 'My heart beats for functional design, both in the physical and digital realm. Travelling along the coast and surfing comes a close second.',
-      icon: { src: iconSaffronBun, alt: '', width: 50.611, height: 50.628, framed: true },
+      title: 'AI tools',
+      items: [
+        { name: 'Claude', logo: 'claude' },
+        { name: 'Lovable', logo: 'lovable' },
+        { name: 'Midjourney', logo: 'midjourney' },
+      ],
     },
   ],
 };
 
+/** section/outside-work */
+export const outsideWork = {
+  title: 'Outside of work',
+  body: "I feel very happy when I explore, with a camper or a backpack. Like the road trip through Europe in an old van, or the time I volunteered as a UX designer in Colombia. Most of the time, though, I'm living a quieter life at home in Malmö, windsurfing in summer and dancing salsa in winter.",
+  photos: [
+    { src: '/images/home/photo-1.webp', alt: 'Saffra sitting in the open door of a blue camper van parked on the grass' },
+    { src: '/images/home/photo-2.webp', alt: 'A windsurfer leaning into the wind on grey, choppy water' },
+    { src: '/images/home/photo-3.webp', alt: 'Saffra with a large backpack in front of a colourful bus in Colombia' },
+  ],
+};
+
+/** section/experience — `roleNote` is the lighter run after the role, e.g. "(volunteer)". */
+export const experience = [
+  {
+    role: 'Product Designer',
+    org: 'Ommej',
+    dates: '2024 – present',
+    description:
+      'End-to-end design of a child-facing app and an admin platform for social services. Focus on lower cognitive load and WCAG.',
+  },
+  {
+    role: 'UX Designer',
+    roleNote: '(volunteer)',
+    org: 'MATT Movilidad, Medellín',
+    dates: 'Feb – Mar 2026',
+    description: 'UX audit and redesign of a key flow on a platform for finding accessible places.',
+  },
+  {
+    role: 'Web Designer',
+    org: 'Freelance',
+    dates: '2023 – 2025',
+    description: 'Built and maintained client websites in WordPress and Squarespace.',
+  },
+  {
+    role: 'Exhibitions & product',
+    org: 'Awake Boards',
+    dates: '2017 – 2020',
+    description: 'Exhibitions, customer experience and assembly at a hardware startup, from concept to launch.',
+  },
+];
+
+export const education = [
+  { role: 'UX Upskill Program', org: 'Hyper Island', dates: 'Ongoing' },
+  { role: 'Introduction to e-Health', org: 'Lund University', dates: '2026' },
+  { role: 'CAD Basics', org: 'Lund University', dates: '2025' },
+  { role: 'BSc Interaction Design', org: 'Linnaeus University', dates: '2023 – 2025' },
+];
+
+/** card/thesis — `url` is still missing; without it the "Thesis" link is not rendered. */
+export const thesis = {
+  tag: 'Bachelor thesis 2025',
+  title: 'How accessible can a no-code website be?',
+  body: "We tested Framer templates against WCAG 2.1. Out of the box they weren't accessible, but fixing what the tool allowed cut failed checks from 50% to 14%.",
+  linkLabel: 'Thesis',
+  url: null,
+};
+
+/** section/contact */
 export const contact = {
   headline: ['Great conversations', 'start with a', 'Swedish fika'],
-  body: ['Tell me about your project over a cup of coffee.', "Let's chat!"],
+  body: 'Let me tell you more about what I can do for your team over a cup of coffee. Let’s chat!',
 };
 
 export const footer = {

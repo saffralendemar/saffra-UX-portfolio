@@ -6,11 +6,11 @@
  *      (the body, composed from components in src/components/case-study).
  *   2. Import it below and add it to `projects` in the order it should appear on the home page.
  */
-import cookiemonster from './cookiemonster';
 import ommej from './ommej';
 import matt from './matt';
+import cookiemonster from './cookiemonster';
 
-export const projects = [cookiemonster, ommej, matt];
+export const projects = [ommej, matt, cookiemonster];
 
 export function getProject(slug) {
   return projects.find((project) => project.slug === slug);

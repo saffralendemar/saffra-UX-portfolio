@@ -1,0 +1,53 @@
+/* section/outside-work — padding 40 / 80, 64 between the text and the photos */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-9);
+  padding: var(--space-7) var(--space-10);
+}
+
+/* 40 between heading and body; body max 742px */
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+  max-width: 742px;
+}
+
+/* outside/photos — three 341 × 329 photos, 48 apart */
+.photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 341px));
+  gap: var(--space-8);
+}
+
+/* media/photo-… — gradient and circle crop are part of the image, radius-2xl */
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-2xl);
+}
+
+@media (max-width: 1023px) {
+  .section {
+    padding: 0 var(--space-8);
+  }
+
+  .photos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+}
+
+/* Phones: one photo per row, at most 341px wide. */
+@media (max-width: 767px) {
+  .section {
+    gap: var(--space-7);
+    padding: 0 var(--space-5);
+  }
+
+  .photos {
+    grid-template-columns: minmax(0, 341px);
+  }
+}

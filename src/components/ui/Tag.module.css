@@ -52,8 +52,9 @@
   line-height: var(--leading-relaxed);
 }
 
-/* Figma Tag component (tone given by name). */
-.named {
+/* Figma Tag component (tone given by name, or size "tag" with a per-project tone). */
+.named,
+.tag-size {
   gap: var(--space-2);
   padding: var(--tag-padding);
   font-weight: var(--weight-medium);

@@ -1,0 +1,165 @@
+/* section/experience — gradient card, 80 between the work list and the education row */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+/* experience/work — 40 between heading and list */
+.work {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+}
+
+/* col/… — items 24 apart with a divider between them */
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.item + .item {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-divider);
+}
+
+/* item/header — role left, dates right, on a shared baseline */
+.itemHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: var(--space-5);
+}
+
+/* text/role — Work Sans SemiBold 20 / 1.7 */
+.role {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-body);
+  line-height: var(--leading-relaxed);
+}
+
+.roleNote {
+  font-weight: var(--weight-regular);
+}
+
+/* text/dates — Poppins Regular 18 / 1.45 */
+.dates {
+  margin: 0;
+  color: var(--color-ink-soft);
+  font-family: var(--font-display);
+  font-size: var(--text-md);
+  line-height: var(--leading-label);
+  white-space: nowrap;
+}
+
+/* text/org — Work Sans Medium 20 / 1.7 */
+.org {
+  margin: 0;
+  color: var(--color-ink-muted);
+  font-family: var(--font-body);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-body);
+  line-height: var(--leading-relaxed);
+}
+
+/* text/description — Work Sans Regular 18 / 1.7 */
+.description {
+  margin: 0;
+  color: var(--color-ink-muted);
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  line-height: var(--leading-relaxed);
+}
+
+/* experience/education-row — 611px list and 429px thesis card, 80 apart */
+.educationRow {
+  display: grid;
+  grid-template-columns: minmax(0, 611fr) minmax(0, 429fr);
+  align-items: start;
+  gap: var(--space-10);
+}
+
+.education {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+/* card/thesis — bg-subtle, radius-xl, padding 32, 16 between blocks */
+.thesis {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  background: var(--color-bg-subtle);
+}
+
+/* tag/thesis — bg-page, radius-sm, Work Sans Medium 14 */
+.thesisTag {
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-page);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-sm);
+  line-height: var(--leading-card);
+}
+
+/* text/h4 — Work Sans SemiBold 20 / 1.7 */
+.thesisTitle {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-body);
+  line-height: var(--leading-relaxed);
+}
+
+.thesisBody {
+  margin: 0;
+  color: var(--color-ink-muted);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-relaxed);
+}
+
+/* Below 1200px: the thesis card moves under the education list. */
+@media (max-width: 1199px) {
+  .section {
+    gap: var(--space-9);
+  }
+
+  .educationRow {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+}
+
+@media (max-width: 767px) {
+  .role,
+  .org,
+  .thesisTitle,
+  .thesisBody {
+    font-size: var(--text-md);
+  }
+
+  .description,
+  .dates {
+    font-size: var(--text-base);
+  }
+}
