@@ -5,23 +5,23 @@
  * (see src/projects/ommej/CaseStudy.jsx) when the content is ready.
  */
 import Button from '../../components/ui/Button';
+import CardPhones from './artwork/CardPhones';
 import TagList from '../../components/ui/Tag';
 import { CaseStudyLayout, CaseHero, BackLink } from '../../components/case-study';
 import styles from './CaseStudy.module.css';
 
 export default function MattCaseStudy({ project }) {
   const { card } = project;
-  const CardArtwork = card.artwork;
   return (
     <CaseStudyLayout theme={{ accent: '#7e7e7e' }}>
       <CaseHero
         title={project.title}
-        subtitle={card.summary.join(' ')}
+        subtitle={card.summary}
         gradient={card.gradient}
         textColor={card.textColor}
-        artwork={<CardArtwork />}
-        artworkWidth={card.artworkWidth}
-        artworkLabel={card.artworkLabel}
+        artwork={<CardPhones />}
+        artworkWidth={353}
+        artworkLabel="Three screens from the MATT Movilidad accessible map concept"
         layout={{ left: 128, gap: 100, textWidth: 416, textGap: 24, height: 772 }}
         topLeft={
           <div className={styles.topLeft}>

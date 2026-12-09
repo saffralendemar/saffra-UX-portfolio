@@ -1,7 +1,7 @@
-/* Figma Footer: same bar as the header (padding, min height), radius-xl. */
+/* Figma Footer: same bar as the header (padding, min height), on the warm page background. */
 .footer {
   padding: var(--space-4) var(--page-gutter);
-  background: var(--color-bg);
+  background: var(--color-bg-page);
 }
 
 .inner {
@@ -68,12 +68,19 @@
 }
 
 .link {
-  color: var(--color-ink-muted);
+  color: var(--color-ink);
   text-decoration: none;
 }
 
-.link:hover {
-  color: var(--color-ink);
+/* Same hover as the header nav links: fade to 60%. */
+.link,
+.social {
+  transition: opacity var(--duration-fast) var(--ease);
+}
+
+.link:hover,
+.social:hover {
+  opacity: 0.6;
 }
 
 .social {

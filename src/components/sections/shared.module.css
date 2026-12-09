@@ -1,0 +1,62 @@
+/* Layout and type shared by the home page sections (Figma Home/V3, node 217:2913). */
+
+/* 1280px panel: the 1440 frame minus --space-10 on each side. */
+.panel {
+  width: min(var(--panel-width), 100% - 2 * var(--page-gutter));
+  margin-inline: auto;
+  box-sizing: border-box;
+  /* Leaves room for the fixed header when the nav scrolls to a section. */
+  scroll-margin-top: var(--header-height);
+}
+
+/* about/experience card — gradient-section-card, radius-xl, padding 80 */
+.card {
+  padding: var(--space-10);
+  border-radius: var(--radius-xl);
+  background: var(--gradient-section-card);
+}
+
+/* Figma text/h2 — Poppins SemiBold 29 / 1.7 */
+.title {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+}
+
+/* Figma body/body — Work Sans 20 / 1.7 */
+.body {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-relaxed);
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 1023px) {
+  .card {
+    padding: var(--space-8);
+  }
+}
+
+@media (max-width: 767px) {
+  .card {
+    padding: var(--space-8) var(--space-5);
+  }
+
+  .title {
+    font-size: var(--text-card);
+  }
+
+  .body {
+    font-size: var(--text-md);
+  }
+}

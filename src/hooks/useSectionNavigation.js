@@ -1,11 +1,15 @@
 import { useCallback } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 
-/** Smoothly scrolls to an element id on the current page. Returns false if it isn't there. */
+/**
+ * Smoothly scrolls to an element id on the current page, honouring its CSS scroll-margin-top
+ * (used to keep section headings clear of the fixed header). Returns false if it isn't there.
+ */
 export function scrollToSection(id, behavior = 'smooth') {
   const el = document.getElementById(id);
   if (!el) return false;
-  window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY, behavior });
+  const margin = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+  window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - margin, behavior });
   return true;
 }
 

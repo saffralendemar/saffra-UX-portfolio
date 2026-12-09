@@ -1,31 +1,23 @@
+/* section/projects — padding 40 / 80 around a 1062px column */
 .section {
-  padding-top: var(--space-12);
-  padding-bottom: 140px;
-  background: var(--color-bg);
+  padding-block: var(--space-7);
 }
 
-.inner {
+/* projects/content — 64 between the heading and the list */
+.content {
   display: flex;
   flex-direction: column;
-  gap: var(--space-5);
-  width: 100%;
+  gap: var(--space-9);
   max-width: var(--content-width);
-  margin: 0 auto;
+  margin-inline: auto;
 }
 
-.title {
-  margin: 0;
-  color: var(--color-ink-muted);
-  font-family: var(--font-display);
-  font-weight: var(--weight-regular);
-  font-size: var(--text-lg);
-  line-height: var(--leading-relaxed);
-}
-
-/* Phones: less empty space around the section. */
 @media (max-width: 767px) {
   .section {
-    padding-top: var(--space-9);
-    padding-bottom: var(--space-10);
+    padding-block: var(--space-5);
+  }
+
+  .content {
+    gap: var(--space-6);
   }
 }

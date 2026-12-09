@@ -1,129 +1,142 @@
+/* card/project-… — 1062 wide, padding 32 / 40 / 40 / 32, radius-xl */
 .card {
-  position: relative;
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
-  width: 100%;
-  padding: 72px var(--space-5) var(--space-5);
+  min-height: 516px;
+  padding: var(--space-6) var(--space-7) var(--space-7) var(--space-6);
   box-sizing: border-box;
-  overflow: hidden;
+  /* clip, not hidden: the mockup shadows reach past the edge, and hidden would let them scroll the card */
+  overflow: clip;
   border-radius: var(--radius-xl);
   background-image: var(--card-gradient);
   color: var(--card-ink);
-  cursor: pointer;
   transition:
     transform 0.22s var(--ease),
     box-shadow 0.22s var(--ease);
 }
 
-.card:hover,
-.card:focus-within {
+.card[data-linked] {
+  cursor: pointer;
+}
+
+.card[data-linked]:hover,
+.card[data-linked]:focus-within {
   transform: translateY(-4px);
   box-shadow: var(--shadow-card-hover);
 }
 
-.tags {
-  position: absolute;
-  top: var(--card-tags-top);
-  left: var(--card-tags-left);
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+
+  .card[data-linked]:hover,
+  .card[data-linked]:focus-within {
+    transform: none;
+  }
 }
 
-.content {
+/* card/body — mockups and text 64 apart, centred together in the card as in Figma */
+.body {
   display: flex;
-  flex-direction: column;
-  gap: var(--space-6);
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-9);
 }
 
-.artwork {
-  width: 100%;
+/* overlay/mockups — as wide as the devices (it shrinks when space runs short) */
+.media {
+  display: flex;
+  flex: 0 1 var(--device-max-width);
+  justify-content: center;
   min-width: 0;
 }
 
-.text {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-5);
-  word-break: break-word;
+/* A box the size of the devices; the shadow in the image hangs outside it. */
+.devices {
+  position: relative;
+  width: min(100%, var(--device-max-width));
+  aspect-ratio: var(--device-ratio);
 }
 
+.devices img {
+  position: absolute;
+  top: var(--image-top);
+  left: var(--image-left);
+  width: var(--image-width);
+  max-width: none;
+  height: auto;
+  pointer-events: none;
+}
+
+/* card/text — 24 between title and summary */
+.text {
+  position: relative;
+  display: flex;
+  flex: 0 0 377px;
+  flex-direction: column;
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+/* text/title — Poppins SemiBold 47 / 70px */
 .title {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: var(--weight-medium);
-  font-size: clamp(32px, 4vw, var(--text-xl));
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-xl);
   line-height: var(--leading-display);
 }
 
+/* text/h3 — Poppins Regular 24 / 1.4 */
 .summary {
   margin: 0;
-  font-family: var(--font-body);
-  font-weight: var(--weight-regular);
-  font-size: var(--text-md);
-  line-height: var(--leading-relaxed);
-  white-space: pre-wrap;
+  font-family: var(--font-display);
+  max-width: 356px;
+  font-size: var(--text-card);
+  line-height: var(--leading-card);
 }
 
-.line {
-  display: block;
-}
-
-.cta {
+/* card/footer — CTA on the right */
+.footer {
   display: flex;
   justify-content: flex-end;
 }
 
-/* Below desktop: let the summary wrap naturally instead of keeping the desktop line breaks,
-   and tighten the title's fixed 70px line height. */
-@media (max-width: 1023px) {
-  .title {
-    line-height: var(--leading-tight);
-  }
-
-  .line {
-    display: inline;
-  }
-}
-
-/* Desktop: the original 1062 × 450 composition. */
-@media (min-width: 1024px) {
+/* Below 900px the mockup and text no longer fit side by side: stack them. */
+@media (max-width: 899px) {
   .card {
-    display: block;
-    height: 450px;
-    padding: 0;
+    min-height: 0;
   }
 
-  .content {
-    position: absolute;
-    top: 50%;
-    left: var(--card-left);
-    flex-direction: row;
-    align-items: flex-start;
-    justify-content: space-between;
-    width: min(var(--card-content-width), calc(100% - var(--card-left) - var(--space-7)));
-    transform: translateY(-50%);
+  .body {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-8);
   }
 
-  .content[data-justify='start'] {
-    justify-content: flex-start;
-    gap: var(--card-gap);
-  }
-
-  .artwork {
-    flex: 0 1 var(--card-artwork-width);
+  .media {
+    flex-basis: auto;
   }
 
   .text {
-    flex: 0 0 var(--card-text-width);
+    flex-basis: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .card {
+    padding: var(--space-5);
   }
 
-  /* Titles may overhang the text column, as in the design ("Matt movilidad"). */
   .title {
-    white-space: nowrap;
+    font-size: var(--text-stat);
+    line-height: var(--leading-tight);
   }
 
-  .cta {
-    position: absolute;
-    right: var(--space-7);
-    bottom: var(--space-7);
+  .summary {
+    font-size: var(--text-md);
   }
 }

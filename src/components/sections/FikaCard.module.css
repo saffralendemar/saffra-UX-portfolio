@@ -55,14 +55,49 @@
   scale: 1 -1;
 }
 
-.coffeeFlip img {
+.cup {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  max-width: none;
-  object-fit: cover;
-  pointer-events: none;
+  overflow: visible;
+}
+
+/* Steam: each wisp rises out of the cup and fades, one after the other. */
+.steam {
+  opacity: 0;
+  animation: steam-rise 2.4s ease-out infinite;
+}
+
+.steam:nth-child(4) {
+  animation-delay: 0.8s;
+}
+
+.steam:nth-child(5) {
+  animation-delay: 1.6s;
+}
+
+@keyframes steam-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  35% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .steam {
+    opacity: 1;
+    animation: none;
+  }
 }
 
 .logomark {
