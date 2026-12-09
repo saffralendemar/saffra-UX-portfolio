@@ -161,6 +161,7 @@ export default function SiteHeader() {
               <li>
                 <a href={site.resumeUrl} className={styles.label} {...resumeLinkProps}>
                   Resume
+                  <span className="visually-hidden"> (opens in a new tab)</span>
                 </a>
               </li>
             </ul>
@@ -226,6 +227,7 @@ export default function SiteHeader() {
             <li className={styles.mobileEntry}>
               <a href={site.resumeUrl} className={styles.mobileLabel} {...resumeLinkProps}>
                 Resume
+                <span className="visually-hidden"> (opens in a new tab)</span>
               </a>
             </li>
           </ul>
