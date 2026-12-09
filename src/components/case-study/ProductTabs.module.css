@@ -2,17 +2,17 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 26px;
+  gap: var(--space-5);
   padding-block: var(--space-7);
 }
 
 .title {
   margin: 0;
   color: var(--color-ink);
-  font-family: var(--font-body);
-  font-weight: var(--weight-medium);
-  font-size: var(--text-md);
-  line-height: var(--leading-normal);
+  font-family: var(--font-display);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
   text-align: center;
 }
 
@@ -102,8 +102,18 @@
   text-align: center;
 }
 
+/* On phones the tabs stay on one line and the strip scrolls sideways. */
 @media (max-width: 767px) {
+  .tablist {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: var(--space-2);
+    max-width: calc(100% - 2 * var(--page-gutter));
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
   .tab {
-    white-space: normal;
+    flex-shrink: 0;
   }
 }

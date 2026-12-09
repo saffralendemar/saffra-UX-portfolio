@@ -22,10 +22,11 @@
 
 .label {
   color: var(--color-ink);
-  font-family: var(--font-body);
-  font-weight: var(--weight-medium);
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
   font-size: var(--text-md);
-  line-height: var(--leading-normal);
+  line-height: var(--leading-tight);
+  text-transform: uppercase;
 }
 
 .value {
