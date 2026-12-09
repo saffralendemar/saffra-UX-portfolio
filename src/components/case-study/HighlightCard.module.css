@@ -14,12 +14,12 @@
   align-items: center;
   gap: var(--space-6);
   max-width: 467px;
-  color: #ffffff;
+  color: var(--color-ink-inverse);
   text-align: center;
 }
 
 .eyebrow {
-  color: #ffffff;
+  color: var(--color-ink-inverse);
 }
 
 .statement {
@@ -32,6 +32,6 @@
 
 @media (max-width: 767px) {
   .statement {
-    font-size: 24px;
+    font-size: var(--text-card);
   }
 }

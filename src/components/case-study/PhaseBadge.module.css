@@ -23,6 +23,6 @@
 
 @media (max-width: 767px) {
   .badge {
-    font-size: 24px;
+    font-size: var(--text-card);
   }
 }

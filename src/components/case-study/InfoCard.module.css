@@ -6,7 +6,7 @@
   min-height: 349px;
   padding: var(--space-7);
   box-sizing: border-box;
-  border-radius: 20.831px;
+  border-radius: var(--radius-xl);
   background: var(--color-bg-muted);
 }
 

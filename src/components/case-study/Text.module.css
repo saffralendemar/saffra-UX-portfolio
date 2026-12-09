@@ -99,6 +99,6 @@
 
 @media (max-width: 767px) {
   .calloutText {
-    font-size: 24px;
+    font-size: var(--text-card);
   }
 }

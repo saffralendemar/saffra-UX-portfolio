@@ -38,10 +38,10 @@
 .link {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  height: 45px;
+  gap: var(--space-icon-gap);
+  height: var(--button-sm-height);
   margin-top: calc(var(--space-5) * -1 + var(--space-1));
-  color: #606cd7;
+  color: var(--color-link);
   font-family: var(--font-display);
   font-weight: var(--weight-semibold);
   font-size: var(--text-sm);
@@ -51,6 +51,6 @@
 }
 
 .link:hover {
-  color: #606cd7;
+  color: var(--color-link);
   opacity: 0.75;
 }

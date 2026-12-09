@@ -35,7 +35,7 @@ a,
 }
 
 :focus-visible {
-  outline: 2px solid #4956ca;
+  outline: 2px solid var(--color-focus);
   outline-offset: 3px;
 }
 
@@ -59,14 +59,14 @@ a,
   padding: 12px 18px;
   border-radius: var(--radius-md);
   background: var(--color-ink);
-  color: #fff;
+  color: var(--color-ink-inverse);
   font: var(--weight-medium) var(--text-sm) / var(--leading-normal) var(--font-display);
   text-decoration: none;
 }
 
 .skip-link:focus {
   top: 16px;
-  color: #fff;
+  color: var(--color-ink-inverse);
 }
 
 @media (prefers-reduced-motion: reduce) {

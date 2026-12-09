@@ -259,7 +259,7 @@ function OnboardingDesign() {
         />
       </CaseSection>
 
-      <CaseSection variant="panel" padding="80px 109px" background="#f9f9f9" labelledBy="ommej-prototype">
+      <CaseSection variant="panel" padding="80px 109px" background="var(--color-bg-muted)" labelledBy="ommej-prototype">
         <PhaseBadge id="ommej-prototype" icon={PencilIcon}>
           Prototype
         </PhaseBadge>
@@ -278,7 +278,7 @@ function OnboardingDesign() {
             <div className={styles.prototypeStrip}>
               <Figure src={prototypeStrip} alt="Overview of all screens in the interactive prototype" width={908} height={94.924} />
             </div>
-            <Button href={PROTOTYPE_URL} size="sm" color="#4956ca" icon={<PlayIcon size={20} />} iconPosition="start">
+            <Button href={PROTOTYPE_URL} size="sm" color="var(--color-brand)" icon={<PlayIcon size={20} />} iconPosition="start">
               Test here
             </Button>
           </div>
@@ -338,7 +338,7 @@ function OnboardingDesign() {
         <div className={styles.resultHeader}>
           <SectionTitle id="ommej-result">Result</SectionTitle>
           <Button
-            color="#4956ca"
+            color="var(--color-brand)"
             href="https://www.figma.com/proto/GA3TQBUNOVyipfeKLdptyN/Ommej--min-fil-?node-id=378-14473&viewport=-17237%2C-836%2C0.26&t=jL51axu0vDklLhCQ-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=378%3A14473&show-proto-sidebar=1&page-id=130%3A18333"
           >
             Test prototype
