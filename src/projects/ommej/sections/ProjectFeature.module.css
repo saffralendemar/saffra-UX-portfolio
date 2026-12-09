@@ -1,0 +1,97 @@
+/* card/project-feature — case-gradient, radius-2xl, 1280 × 730, summary pinned right (pr 120). */
+.card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 730px;
+  padding-right: var(--space-12);
+  box-sizing: border-box;
+  overflow: hidden;
+  border-radius: var(--radius-2xl);
+  background: var(--case-gradient);
+}
+
+/*
+ * overlay/mockups — the export includes the mockups' drop shadow, so the image box is larger than
+ * the Figma layer: (left 88, top 168) minus the shadow's 37 / 40px reach on that side.
+ */
+.mockups {
+  position: absolute;
+  top: calc(168px - 40px);
+  left: calc(88px - 37px);
+  width: calc(1875px / 2);
+  height: auto;
+  pointer-events: none;
+}
+
+/* project/summary */
+.summary {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  width: 416px;
+  color: var(--color-ink);
+}
+
+/* heading/display */
+.title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-xl);
+  line-height: var(--leading-display);
+}
+
+/* heading/subtitle */
+.lead {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+}
+
+/* Below the full 1280 card the mockups would run under the text: stack text over image. */
+@media (max-width: 1343px) {
+  .card {
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
+    padding: var(--space-10) var(--space-10) 0;
+    gap: var(--space-6);
+  }
+
+  .summary {
+    width: auto;
+    max-width: 640px;
+  }
+
+  .mockups {
+    position: static;
+    width: 100%;
+    max-width: 940px;
+    margin: 0 auto calc(-1 * var(--space-10));
+  }
+}
+
+@media (max-width: 767px) {
+  .card {
+    padding: var(--space-6) var(--space-5) 0;
+  }
+
+  .title {
+    font-size: var(--text-stat);
+    line-height: var(--leading-tight);
+  }
+
+  .lead {
+    font-size: var(--text-body);
+  }
+
+  .mockups {
+    margin-bottom: calc(-1 * var(--space-6));
+  }
+}

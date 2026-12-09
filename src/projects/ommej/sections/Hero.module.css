@@ -1,0 +1,119 @@
+/* hero/card — gradient-hero-card, radius-3xl, padding 80 / 80 / 0 / 80 */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-9);
+  padding: var(--space-10) var(--space-10) 0;
+  box-sizing: border-box;
+  border-radius: var(--radius-3xl);
+  background: var(--gradient-hero-card);
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+/* media/logo — 64px brand circle with the Ommej wordmark */
+.logo {
+  position: relative;
+  display: block;
+  flex-shrink: 0;
+  width: var(--space-9);
+  height: var(--space-9);
+  border-radius: var(--radius-pill);
+  background: var(--color-brand);
+}
+
+/* heading/display */
+.title {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-xl);
+  line-height: var(--leading-display);
+}
+
+/* hero/body — 676px text column + 323px facts, 80px apart */
+.body {
+  display: grid;
+  grid-template-columns: minmax(0, 676fr) minmax(0, 323fr);
+  gap: var(--space-10);
+  max-width: calc(676px + 323px + var(--space-10));
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
+}
+
+.contribution {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.facts {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-6);
+}
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 1023px) {
+  .card {
+    padding: var(--space-8) var(--space-8) 0;
+  }
+
+  .body {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  /* Facts sit side by side under the text on tablets. */
+  .facts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+@media (max-width: 767px) {
+  .card {
+    gap: var(--space-7);
+    padding: var(--space-6) var(--space-5) 0;
+    border-radius: var(--radius-2xl);
+  }
+
+  .title {
+    font-size: var(--text-stat);
+    line-height: var(--leading-tight);
+  }
+
+  .facts {
+    display: flex;
+  }
+}
+
+/* button/view-ommej keeps the Figma button height (45px) as its hit area. */
+.intro .link {
+  height: var(--button-sm-height);
+}

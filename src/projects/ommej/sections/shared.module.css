@@ -1,0 +1,73 @@
+/* Layout and type shared by the Ommej case sections (Figma page/case-ommej/V3). */
+
+/* 1120px text column: the 1440 frame minus --space-section-x on each side. */
+.column {
+  width: min(calc(var(--panel-width) - 2 * var(--space-10)), 100% - 2 * var(--page-gutter));
+  margin-inline: auto;
+}
+
+/* 1280px panel: the 1440 frame minus --space-10 on each side. */
+.panel {
+  width: min(var(--panel-width), 100% - 2 * var(--page-gutter));
+  margin-inline: auto;
+}
+
+/* Figma heading/section-title: Poppins SemiBold 29 / 1.7 */
+.title {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+}
+
+/* Lighter run inside a title, e.g. "(overview)" */
+.titleAside {
+  color: var(--color-button-dark);
+  font-weight: var(--weight-regular);
+}
+
+.body {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-relaxed);
+}
+
+.caption {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: var(--text-label);
+  line-height: var(--leading-normal);
+  text-align: center;
+}
+
+/* Wide diagrams scroll sideways on small screens instead of shrinking past legibility. */
+.scroller {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.scroller:focus-visible {
+  outline-offset: 4px;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 767px) {
+  .title {
+    font-size: var(--text-card);
+  }
+
+  .body {
+    font-size: var(--text-md);
+  }
+}

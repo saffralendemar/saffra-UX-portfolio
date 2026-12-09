@@ -1,0 +1,255 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+/* solution/intro — 702px text, 302px meta, space-between */
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-8);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  max-width: 702px;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
+}
+
+.paragraphs > p {
+  color: var(--color-button-dark);
+}
+
+.meta {
+  flex: 0 0 302px;
+}
+
+/* solution/showcase */
+.showcase {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  margin: 0;
+}
+
+/* card/solution-flow — case-gradient, radius-2xl, padding 100 / 64 / 48 / 64 */
+.card {
+  padding: var(--space-11) var(--space-9) var(--space-8);
+  border-radius: var(--radius-2xl);
+  background: var(--case-gradient);
+}
+
+/* flow/stage — 879px wide: QR channels, arrows, then the two phones */
+.stage {
+  display: flex;
+  align-items: flex-start;
+  max-width: 879px;
+  margin-inline: auto;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+}
+
+/* flow/qr-channels */
+.channels {
+  display: flex;
+  flex: 0 0 221px;
+  flex-direction: column;
+  gap: var(--space-7);
+  margin-top: 13px;
+}
+
+.channels .step {
+  gap: var(--space-4);
+}
+
+/* overlay/flow-arrows — starts 20px inside the QR column, ends 20px before the phones */
+.arrows {
+  flex: 0 0 120px;
+  height: auto;
+  margin: 146px var(--space-5) 0 calc(-1 * var(--space-5));
+  color: var(--color-ink-muted);
+}
+
+/* flow/phones — 100px down to leave room for the result badge */
+.phones {
+  display: flex;
+  flex: 1;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-top: var(--space-11);
+}
+
+.phone {
+  flex: 0 1 223px;
+  gap: var(--space-5);
+}
+
+/* flow/ellipsis — three 5px dots, 13px apart, at the phones' midline */
+.ellipsis {
+  display: flex;
+  gap: var(--space-2);
+  align-self: center;
+  margin-bottom: var(--space-8);
+}
+
+.ellipsis span {
+  width: 5px;
+  height: 5px;
+  border-radius: var(--radius-pill);
+  background: var(--color-ink-muted);
+}
+
+.invitation {
+  position: relative;
+}
+
+/* overlay/pinned-result — pill + 63px stem, overlapping the phone's top edge by 3px */
+.badge {
+  position: absolute;
+  top: calc(-1 * var(--space-11));
+  left: 50%;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateX(-50%);
+}
+
+.pill {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-pill);
+  background: var(--case-accent);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-label);
+  line-height: var(--leading-label);
+  white-space: nowrap;
+}
+
+.stem {
+  width: 3px;
+  height: 63px;
+  margin-top: -5px;
+  background: var(--case-accent);
+}
+
+/* text/note — ink-faint in Figma; ink-soft here for WCAG AA contrast on the page background */
+.note {
+  color: var(--color-ink-soft);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-relaxed);
+  text-align: center;
+}
+
+@media (max-width: 1023px) {
+  .intro {
+    flex-direction: column;
+  }
+
+  .meta {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .card {
+    padding: var(--space-8) var(--space-6);
+  }
+
+  /* No room for the joining arrows: QR channels sit in a row above the phones. */
+  .stage {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-8);
+    max-width: 560px;
+  }
+
+  .channels {
+    flex: none;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-end;
+    margin-top: 0;
+  }
+
+  .channels .step {
+    flex: 0 1 200px;
+  }
+
+  .arrows {
+    display: none;
+  }
+
+  .phones {
+    margin-top: 0;
+  }
+
+  .phone {
+    flex-basis: 42%;
+  }
+
+  /* The badge joins the flow above the invitation phone so it can't run off the card. */
+  .invitation {
+    justify-content: flex-end;
+  }
+
+  .badge {
+    position: static;
+    transform: none;
+    order: -1;
+    margin-bottom: -3px;
+  }
+
+  .pill {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .stem {
+    height: var(--space-5);
+  }
+
+  .phones {
+    align-items: flex-end;
+  }
+}
+
+@media (max-width: 767px) {
+  .card {
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .pill {
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--text-xs);
+  }
+
+  .ellipsis {
+    gap: var(--space-1);
+  }
+
+  .note {
+    font-size: var(--text-md);
+  }
+}
+
+/* button/view-full-solution — 45px tall hit area, as in Figma */
+.body .link {
+  height: var(--button-sm-height);
+}

@@ -1,0 +1,30 @@
+/* challenge/row — 700px text, 308px callout, space-between */
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-6);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  max-width: 700px;
+}
+
+.callout {
+  flex: 0 0 308px;
+}
+
+@media (max-width: 1023px) {
+  .row {
+    flex-direction: column;
+    gap: var(--space-8);
+  }
+
+  .callout {
+    flex-basis: auto;
+    max-width: 480px;
+  }
+}
