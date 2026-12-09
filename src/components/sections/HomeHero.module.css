@@ -42,7 +42,7 @@
   gap: var(--space-6);
 }
 
-/* status/open-for-work — 16px dot, Poppins 18 */
+/* status/open-for-work — 12px dot with a 4px halo, Poppins 18 */
 .status {
   display: flex;
   align-items: center;
@@ -56,10 +56,14 @@
 
 .statusDot {
   flex-shrink: 0;
-  width: var(--space-4);
-  height: var(--space-4);
+  width: var(--space-3);
+  height: var(--space-3);
   border-radius: var(--radius-pill);
   background: var(--color-status-dot);
+  /* A soft halo in the same mint, so the pale dot reads on the light hero. */
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-status-dot) 45%, transparent);
+  /* Inset by the halo's reach, so the halo's edge lines up with the text above. */
+  margin-left: var(--space-1);
   animation: status-blink 1.6s ease-in-out infinite;
 }
 

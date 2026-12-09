@@ -19,8 +19,10 @@ const ommej = {
     image: {
       src: '/images/home/mockup-ommej.webp',
       alt: 'The Ommej admin platform in a browser next to the child app’s welcome screen on a phone',
-      width: 454,
-      height: 347,
+      width: 612,
+      height: 459,
+      /** Where the devices sit inside the image; the rest is drop shadow. */
+      devices: { left: 23, top: 23, right: 163, bottom: 165 },
     },
   },
   CaseStudy: lazy(() => import('./CaseStudy')),

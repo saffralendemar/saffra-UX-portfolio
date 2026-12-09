@@ -1,8 +1,29 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import fikaBackground from '../../assets/images/FikaSectionBackground.svg';
-import coffeeIcon from '../../assets/images/86be58a531d7b796319cd9328a5f9675b97c83f9.webp';
 import fikaLogomark from '../../assets/images/fika-logomark.svg';
 import styles from './FikaCard.module.css';
+
+/**
+ * The coffee cup, redrawn from the original icon (211 × 211) so the three wisps of steam can
+ * rise out of it on their own.
+ */
+function CoffeeCup() {
+  return (
+    <svg viewBox="0 0 211 211" fill="none" className={styles.cup}>
+      <g stroke="var(--color-ink-icon)" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M40 94H145V174A20 20 0 0 1 125 194H60A20 20 0 0 1 40 174Z" />
+        <path d="M145 94H168A22.5 22.5 0 0 1 168 139H145" />
+        {[0, 32, 64].map((dx) => (
+          <path
+            key={dx}
+            className={styles.steam}
+            d={`M${60 + dx} 74C${54 + dx} 66 ${54 + dx} 58 ${60 + dx} 50C${66 + dx} 42 ${66 + dx} 30 ${62 + dx} 22`}
+          />
+        ))}
+      </g>
+    </svg>
+  );
+}
 
 /** Width of the original 416 × 406 composition; the stage is drawn at this size and scaled. */
 const DESIGN_WIDTH = 416;
@@ -34,7 +55,7 @@ export default function FikaCard() {
           <div className={styles.fika}>
             <div className={styles.coffee}>
               <div className={styles.coffeeFlip}>
-                <img src={coffeeIcon} alt="" />
+                <CoffeeCup />
               </div>
             </div>
             <div className={styles.logomark}>

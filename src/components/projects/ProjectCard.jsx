@@ -4,6 +4,25 @@ import TagList from '../ui/Tag';
 import styles from './ProjectCard.module.css';
 
 /**
+ * The exported mockup includes its drop shadow, which reaches further right and down than
+ * up and left. The image is placed inside a box the size of the devices alone (the shadow
+ * hangs outside it), so centring that box centres the devices — as on the Ommej case card.
+ * Devices show at their Figma size, so a phone is about as wide in every card.
+ */
+function deviceStyle({ width, height, devices: d }) {
+  const deviceWidth = width - d.left - d.right;
+  const deviceHeight = height - d.top - d.bottom;
+  const pct = (value, of) => `${(value / of) * 100}%`;
+  return {
+    '--device-max-width': `${deviceWidth}px`,
+    '--device-ratio': `${deviceWidth} / ${deviceHeight}`,
+    '--image-left': pct(-d.left, deviceWidth),
+    '--image-top': pct(-d.top, deviceHeight),
+    '--image-width': pct(width, deviceWidth),
+  };
+}
+
+/**
  * ProjectCard — Figma card/project-… (Home/V3): tags, mockup + title and summary, and a
  * CTA in the footer. Colours come from each project's `card` data.
  *
@@ -36,15 +55,17 @@ export default function ProjectCard({ project, headingLevel = 3 }) {
       <TagList tags={card.tags} size="tag" tone={card.tagTone} label={`${project.title} tags`} />
 
       <div className={styles.body}>
-        <div className={styles.media}>
-          <img
-            src={card.image.src}
-            alt={card.image.alt}
-            width={card.image.width}
-            height={card.image.height}
-            loading="lazy"
-            decoding="async"
-          />
+        <div className={styles.media} style={deviceStyle(card.image)}>
+          <div className={styles.devices}>
+            <img
+              src={card.image.src}
+              alt={card.image.alt}
+              width={card.image.width}
+              height={card.image.height}
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
         </div>
         <div className={styles.text}>
           <Heading id={titleId} className={styles.title}>
@@ -60,7 +81,7 @@ export default function ProjectCard({ project, headingLevel = 3 }) {
             {card.cta}
           </Button>
         ) : (
-          <Button color={card.buttonColor} className={styles.comingSoon}>
+          <Button color={card.buttonColor}>
             {card.cta}
           </Button>
         )}

@@ -21,8 +21,10 @@ const matt = {
     image: {
       src: '/images/home/mockup-matt.webp',
       alt: 'Three MATT Movilidad screens: a map of accessible places in Medellín, a wheelchair-user question and a contributor sign-up',
-      width: 357,
-      height: 228,
+      width: 419,
+      height: 283,
+      /** Where the devices sit inside the image; the rest is drop shadow. */
+      devices: { left: 28, top: 28, right: 28, bottom: 28 },
     },
   },
   CaseStudy: lazy(() => import('./CaseStudy')),

@@ -19,8 +19,10 @@ const cookiemonster = {
     image: {
       src: '/images/home/mockup-cookiemonster.webp',
       alt: 'The CookieMonster welcome dialog over a shopping website in a browser window',
-      width: 451,
-      height: 338,
+      width: 611,
+      height: 459,
+      /** Where the devices sit inside the image; the rest is drop shadow. */
+      devices: { left: 22, top: 23, right: 216, bottom: 185 },
     },
   },
   CaseStudy: lazy(() => import('./CaseStudy')),

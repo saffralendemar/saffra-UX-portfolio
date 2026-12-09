@@ -132,6 +132,6 @@ export const contact = {
 };
 
 export const footer = {
-  contactLabel: 'Contact',
+  contactLabel: 'Contact me',
   cta: 'Keep in touch',
 };

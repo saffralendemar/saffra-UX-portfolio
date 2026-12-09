@@ -3,8 +3,11 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
+  min-height: 516px;
   padding: var(--space-6) var(--space-7) var(--space-7) var(--space-6);
-  overflow: hidden;
+  box-sizing: border-box;
+  /* clip, not hidden: the mockup shadows reach past the edge, and hidden would let them scroll the card */
+  overflow: clip;
   border-radius: var(--radius-xl);
   background-image: var(--card-gradient);
   color: var(--card-ink);
@@ -34,30 +37,45 @@
   }
 }
 
-/* card/body — mockup and text side by side, 64 apart */
+/* card/body — mockups and text 64 apart, centred together in the card as in Figma */
 .body {
   display: flex;
+  flex: 1;
   align-items: center;
   justify-content: center;
   gap: var(--space-9);
 }
 
-/* overlay/mockups — the image includes the devices' drop shadow */
+/* overlay/mockups — as wide as the devices (it shrinks when space runs short) */
 .media {
-  flex: 0 1 auto;
+  display: flex;
+  flex: 0 1 var(--device-max-width);
+  justify-content: center;
   min-width: 0;
 }
 
-.media img {
-  display: block;
-  max-width: 100%;
+/* A box the size of the devices; the shadow in the image hangs outside it. */
+.devices {
+  position: relative;
+  width: min(100%, var(--device-max-width));
+  aspect-ratio: var(--device-ratio);
+}
+
+.devices img {
+  position: absolute;
+  top: var(--image-top);
+  left: var(--image-left);
+  width: var(--image-width);
+  max-width: none;
   height: auto;
+  pointer-events: none;
 }
 
 /* card/text — 24 between title and summary */
 .text {
+  position: relative;
   display: flex;
-  flex: 0 1 377px;
+  flex: 0 0 377px;
   flex-direction: column;
   gap: var(--space-5);
   min-width: 0;
@@ -87,20 +105,20 @@
   justify-content: flex-end;
 }
 
-.comingSoon {
-  font-weight: var(--weight-regular);
-}
-
 /* Below 900px the mockup and text no longer fit side by side: stack them. */
 @media (max-width: 899px) {
+  .card {
+    min-height: 0;
+  }
+
   .body {
     flex-direction: column;
-    align-items: flex-start;
-    gap: var(--space-6);
+    align-items: stretch;
+    gap: var(--space-8);
   }
 
   .media {
-    align-self: center;
+    flex-basis: auto;
   }
 
   .text {
