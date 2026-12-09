@@ -1,0 +1,69 @@
+.card {
+  gap: var(--space-10);
+}
+
+.intro,
+.sketching {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.sketchingHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 628px;
+}
+
+/* sketching/images — four 260 × 360 photos, radius-xs, 8px apart */
+.sketches {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 260px));
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sketches img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-xs);
+}
+
+.ideation {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+}
+
+.ideationHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.text {
+  max-width: 700px;
+}
+
+.prototyping {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.prototypingText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  max-width: 700px;
+}
+
+@media (max-width: 767px) {
+  .sketches {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

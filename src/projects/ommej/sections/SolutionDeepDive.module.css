@@ -1,0 +1,217 @@
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+}
+
+/* ledger/row — two 548px cards, 24px apart */
+.ledgerRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+}
+
+.ledger {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-5);
+  padding: var(--space-6);
+  border-radius: var(--radius-2xl);
+}
+
+.shipped {
+  --marker: var(--color-brand);
+  background: var(--color-bg);
+}
+
+.next {
+  --marker: var(--color-ink-muted);
+}
+
+.ledger.next {
+  background: var(--color-bg-tile);
+}
+
+/* heading/card-title — Poppins Regular 24 / 1.4 */
+.ledgerTitle {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-card);
+  line-height: var(--leading-card);
+}
+
+.ledgerList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-relaxed);
+}
+
+.ledgerList li {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-4);
+}
+
+/* list/item Marker — 12px dot */
+.ledgerList li::before {
+  content: '';
+  flex-shrink: 0;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--marker);
+  transform: translateY(1px);
+}
+
+/* deep-dive/shipped */
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+}
+
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.featureText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  max-width: 700px;
+}
+
+.shot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-5);
+  margin: 0;
+}
+
+.shotImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-xl);
+}
+
+/* text/caption in body style, ink-soft */
+.shotCaption {
+  color: var(--color-ink-soft);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-relaxed);
+  text-align: center;
+}
+
+/* figure-row/invitation-modals */
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+}
+
+/* feature/sign-up-log-in — text 467 and figure 541, side by side */
+.split {
+  flex-direction: row;
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+
+.split .featureText {
+  flex: 0 1 467px;
+}
+
+.splitShot {
+  flex: 0 1 541px;
+}
+
+/* deep-dive/next */
+.nextBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.nextContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.ideas {
+  display: grid;
+  grid-template-columns: minmax(0, 500px) minmax(0, 500px);
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+
+@media (max-width: 1023px) {
+  .ledgerRow,
+  .ideas {
+    grid-template-columns: 1fr;
+  }
+
+  .split {
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  .split .featureText,
+  .splitShot {
+    flex: none;
+  }
+
+  .splitShot {
+    width: min(100%, 541px);
+    align-self: center;
+  }
+
+  .features {
+    gap: var(--space-9);
+  }
+}
+
+@media (max-width: 767px) {
+  .ledger {
+    padding: var(--space-5);
+  }
+
+  .ledgerList,
+  .shotCaption {
+    font-size: var(--text-md);
+  }
+
+  .shotImage {
+    border-radius: var(--radius-lg);
+  }
+
+  .features {
+    gap: var(--space-8);
+  }
+}
+
+@media (max-width: 599px) {
+  .pair {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,5 +1,5 @@
 import { Callout, Eyebrow } from '../../../components/case-study';
-import { Tag } from '../../../components/ui/Tag';
+import AiTag from './AiTag';
 import Media from './Media';
 import ScrollFigure from './ScrollFigure';
 import shared from './shared.module.css';
@@ -36,7 +36,7 @@ const ROLES = [
       ['Status', 'Finds Ommej without an invitation'],
       ['Age', '8–16, mostly around 12'],
     ],
-    characteristics: ['Seeks help on their own', 'Know nothing about Ommej', 'Shares story voluntarly'],
+    characteristics: ['Seeks help on their own', 'Know nothing about Ommej', 'Shares story voluntarily'],
     needs: ['A self-explanatory introduction', 'A quick sense of value'],
   },
 ];
@@ -122,10 +122,8 @@ export default function Define() {
           <div className={`${shared.textRow} ${styles.synthesisRow}`}>
             <div>
               <div className={shared.eyebrowRow}>
-                <Eyebrow as="h4">Syntesizing data</Eyebrow>
-                <ul className={shared.tagList}>
-                  <Tag tone="phase">AI-assisted</Tag>
-                </ul>
+                <Eyebrow as="h4">Synthesizing data</Eyebrow>
+                <AiTag />
               </div>
               <p className={shared.body}>
                 On a startup budget, I started with the feedback we already had. Claude helped me gather 100 insights in
@@ -157,7 +155,7 @@ export default function Define() {
               src="/images/ommej/research-board.webp"
               box={{ width: 641, height: 474 }}
               bleed={[8.5, 20.5, 23.5, 20.5]}
-              alt="A Miro board titled “The child's way in”, with the insights clustered as sticky notes into themes: children lose motivation in the long flow, account and invitation friction, and getting started."
+              alt="A Miro board titled “The child's way in”, with the insights clustered as sticky notes into themes: children lose energy or don't understand the whole flow, account, log-in and invitation create friction, friction when children get started, and working on the go."
             />
           </div>
         </div>

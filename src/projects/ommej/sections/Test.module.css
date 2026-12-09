@@ -1,0 +1,92 @@
+/* test/card — flat bg-subtle instead of the section gradient */
+.card {
+  background: var(--color-bg-subtle);
+}
+
+/* card/rainbow-sheet — bg-tint, radius-lg, padding 24 / 32 */
+.sheet {
+  min-width: 0;
+  padding: var(--space-5) var(--space-6);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-tint);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+/* text/caption in label/tag style */
+.caption {
+  padding-bottom: var(--space-2);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-sm);
+  line-height: var(--leading-card);
+  text-align: left;
+}
+
+.issueHead,
+.participant {
+  padding: var(--space-1);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-caption);
+  line-height: var(--leading-compact);
+}
+
+/* Figma: "Issue" in ink-faint; ink-soft for AA contrast on bg-tint. */
+.issueHead {
+  color: var(--color-ink-soft);
+  text-align: left;
+}
+
+.participant {
+  width: 64px;
+  color: var(--color-ink-muted);
+  text-align: center;
+}
+
+.participant abbr {
+  text-decoration: none;
+}
+
+.issue {
+  padding: var(--space-3) var(--space-1);
+  border-top: 1px solid var(--color-divider);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-body);
+  line-height: var(--leading-relaxed);
+  text-align: left;
+}
+
+.cell {
+  border-top: 1px solid var(--color-divider);
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* marker/hit */
+.hit {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--color-ink-muted);
+  vertical-align: middle;
+}
+
+@media (max-width: 767px) {
+  .sheet {
+    padding: var(--space-4);
+  }
+
+  .issue {
+    font-size: var(--text-md);
+    line-height: var(--leading-normal);
+  }
+
+  .participant {
+    width: var(--space-7);
+  }
+}
