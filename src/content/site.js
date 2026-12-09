@@ -61,6 +61,6 @@ export const contact = {
 };
 
 export const footer = {
-  items: ['Legal Notice', 'Privacy Policy', 'Built with Claude'],
+  contactLabel: 'Contact',
   cta: 'Keep in touch',
 };
