@@ -1,7 +1,9 @@
 .page {
-  --case-accent: #c8caff;
-  --case-accent-strong: #4956ca;
-  --case-highlight: #4956ca;
+  --case-accent: #b0b6f7;
+  --case-accent-soft: #dadaff;
+  --case-accent-strong: var(--color-brand);
+  --case-highlight: var(--color-brand);
+  --case-gradient: linear-gradient(133.73deg, #6d74b9 0%, #9ea4e2 31.3%, #9ea4e2 76.9%, #7a82cf 100%);
   display: flex;
   flex-direction: column;
   align-items: center;

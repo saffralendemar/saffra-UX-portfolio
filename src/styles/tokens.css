@@ -1,41 +1,68 @@
 /*
- * Design tokens — extracted from the original Claude Design / Figma export.
+ * Design tokens — mirror the variables and styles in the Figma file
+ * "Portfolio V2 byggd med Claude" (updated 2026-12-09).
  * Values are in CSS pixels at the 1440px desktop design width.
  */
 :root {
   /* Colour */
   --color-bg: #ffffff;
-  --color-bg-subtle: #fcfcfc;
+  --color-bg-subtle: #fdfdfc;
   --color-bg-muted: #f9f9f9;
+  --color-bg-tile: #f8f8f8;
+  --color-bg-tint: #eceffe;
+  --color-bg-page: #f5f4f0;
   --color-ink: #000000;
   --color-ink-body: oklch(0.145 0 0);
   --color-ink-muted: #494949;
   --color-ink-soft: #5d5c5c;
+  --color-ink-faint: #808080;
   --color-ink-strikethrough: #959595;
   --color-ink-icon: #121330;
+  --color-ink-inverse: #ffffff;
   --color-border: #a7a7a7;
-  --color-divider: #d9d9d9;
+  --color-divider: #e3e3e3;
+  --color-line: #757575;
   --color-tag-bg: #f1f1f1;
-  --color-button-dark: #494949;
+  --color-button-dark: #313131;
+  --color-brand: #4956ca;
+  --color-focus: var(--color-brand);
+  --color-link: #606cd7;
   --color-status-available: #bbf7e9;
-  --color-linkedin: #ababe7;
+  --color-status-dot: #90f7d6;
+  --color-status-ink: #2b3070;
+  --color-flow-primary: #9b6bf2;
+  --color-flow-success: #66d575;
 
   /* Gradients */
-  --gradient-home-hero: linear-gradient(142.28deg, rgb(171, 171, 231) 27.861%, rgb(143, 225, 208) 97.621%);
+  --gradient-home-hero: linear-gradient(130.13deg, rgb(143, 225, 208) 10%, rgb(171, 171, 231) 100%);
   --gradient-dark-card: linear-gradient(-22.1925deg, rgb(49, 49, 49) 23.475%, rgb(0, 0, 0) 76.525%);
   --gradient-persona-card: linear-gradient(-53.3266deg, rgb(49, 49, 49) 23.475%, rgb(0, 0, 0) 76.525%);
+  --gradient-section-card: linear-gradient(180deg, #ffffff 0%, rgba(249, 247, 246, 0) 70%, rgba(249, 247, 246, 0) 80%, #ffffff 100%);
+  --gradient-hero-card: linear-gradient(180deg, #ffffff 0%, rgba(249, 247, 246, 0) 84%);
+  --black-gradient: linear-gradient(0deg, #000000 0%, #313131 100%);
 
   /* Typography */
   --font-display: 'Poppins', sans-serif;
   --font-body: 'Work Sans', sans-serif;
 
+  --text-2xs: 10px;
   --text-caption: 11px;
+  --text-xs: 12px;
   --text-sm: 14px;
+  --text-label: 15px;
+  --text-base: 16px;
   --text-md: 18px;
+  --text-body: 20px;
+  --text-card: 24px;
   --text-lg: 29px;
+  --text-stat: 32px;
   --text-xl: 47px;
 
+  --leading-snug: 1.1;
   --leading-tight: 1.2;
+  --leading-compact: 1.25;
+  --leading-card: 1.4;
+  --leading-label: 1.45;
   --leading-normal: 1.5;
   --leading-relaxed: 1.7;
   --leading-display: 70px;
@@ -44,6 +71,7 @@
   --weight-regular: 400;
   --weight-medium: 500;
   --weight-semibold: 600;
+  --weight-bold: 700;
 
   /* Spacing scale */
   --space-1: 4px;
@@ -58,13 +86,24 @@
   --space-10: 80px;
   --space-11: 100px;
   --space-12: 120px;
+  --space-icon-gap: 10px;
+  --space-section-x: 160px;
+  --space-panel-x: 112px;
+
+  /* Component sizing */
+  --button-sm-padding: 9px 18px;
+  --button-sm-height: 45px;
+  --tag-padding: 8px 12px;
 
   /* Radius */
-  --radius-sm: 7px;
+  --radius-xs: 3px;
+  --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;
   --radius-xl: 20px;
-  --radius-pill: 23.916px;
+  --radius-2xl: 24px;
+  --radius-3xl: 36px;
+  --radius-pill: 999px;
 
   /* Layout */
   --header-height: 93px;
@@ -82,7 +121,24 @@
   --duration-base: 0.25s;
 
   /* Elevation */
+  --shadow-card: 0 3px 8px rgba(40, 46, 120, 0.18), 0 1px 2px rgba(40, 46, 120, 0.1);
   --shadow-card-hover: 0 12px 32px rgba(0, 0, 0, 0.12);
+  --shadow-image: 0 4px 13px rgba(0, 0, 0, 0.14);
+  --shadow-screenshot: 0 4px 4px -4px rgba(12, 12, 13, 0.05), 0 16px 32px -4px rgba(12, 12, 13, 0.1);
+  --shadow-screen:
+    -1px 0.5px 2.4px rgba(0, 0, 0, 0.05),
+    -4.3px 2.4px 4.8px rgba(0, 0, 0, 0.04),
+    -9.1px 5.3px 6.2px rgba(0, 0, 0, 0.03),
+    -16.3px 9.6px 7.7px rgba(0, 0, 0, 0.01);
+  --shadow-device:
+    -1px 0.5px 2.4px rgba(0, 0, 0, 0.05),
+    -4.3px 2.4px 4.8px rgba(0, 0, 0, 0.04),
+    -9.1px 5.3px 6.2px rgba(0, 0, 0, 0.03),
+    -16.3px 9.6px 7.7px rgba(0, 0, 0, 0.01),
+    -25.9px 14.4px 8.1px rgba(0, 0, 0, 0);
+  --shadow-mockup: 37.4px 37.4px 70.1px rgba(0, 0, 0, 0.25), 9.3px 9.3px 23.4px rgba(0, 0, 0, 0.35);
+  --blur-glass: 50px;
+  --blur-soft: 4.7px;
 
   /* Breakpoints (reference only — CSS custom properties can't be used in media queries):
      sm 640px · md 768px · lg 1024px · xl 1280px */

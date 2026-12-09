@@ -54,7 +54,7 @@ import aiPrompts from '../../assets/images/cb3215c9e56a0dd28547d69aa55e6277148a9
 
 import styles from './CaseStudy.module.css';
 
-const theme = { accent: '#c8caff', highlight: '#4956ca' };
+const theme = { accent: '#b0b6f7', highlight: 'var(--color-brand)' };
 
 const PROTOTYPE_URL =
   'https://www.figma.com/proto/GA3TQBUNOVyipfeKLdptyN/Ommej--min-fil-?page-id=130%3A3663&node-id=130-9762&viewport=433%2C-213%2C0.08&t=hxHm97seZ0REUxLO-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=130%3A9704&show-proto-sidebar=1';
