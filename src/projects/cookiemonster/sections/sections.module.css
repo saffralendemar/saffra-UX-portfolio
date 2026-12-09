@@ -1,0 +1,219 @@
+/*
+ * CookieMonster section layouts. Shared type, cards and rows come from
+ * components/case-study/CaseLayout.module.css; this file only arranges them.
+ * Tokens only — mirrors the Ommej case (Figma page/case-ommej/V3).
+ */
+
+/* hero/feature — case-gradient title card: artwork left, summary right (like card/project-feature) */
+.feature {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-10);
+  padding: var(--space-10) var(--space-12) var(--space-10) var(--space-10);
+  box-sizing: border-box;
+  border-radius: var(--radius-2xl);
+  background: var(--case-gradient);
+}
+
+.featureArt {
+  flex: 0 1 627px;
+  min-width: 0;
+}
+
+.summary {
+  display: flex;
+  flex: 0 1 416px;
+  flex-direction: column;
+  gap: var(--space-5);
+  color: var(--color-ink);
+}
+
+/* heading/display */
+.featureTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-xl);
+  line-height: var(--leading-display);
+}
+
+/* heading/subtitle */
+.lead {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+}
+
+/* solution/intro — text, then the 302px meta list, space-between */
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-8);
+}
+
+.introText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  max-width: 702px;
+}
+
+.introBody {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
+}
+
+.meta {
+  flex: 0 0 302px;
+}
+
+/* Visible marker on copy that still needs the author's text. */
+.draft {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+/* Discover/Define/Test blocks: eyebrow + copy, 24px apart; blocks 48px apart. */
+.blocks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.subBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.text {
+  max-width: 700px;
+}
+
+/* define/personas — three dark persona cards */
+.personas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.personas > li {
+  display: flex;
+}
+
+.personas > li > * {
+  flex: 1;
+}
+
+/* Develop and deep-dive groups: header then media, 40px apart */
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+}
+
+.groupCard {
+  gap: var(--space-10);
+}
+
+.processCard {
+  gap: var(--space-10);
+  background: var(--color-bg-subtle);
+}
+
+/* deep-dive/cta — prompt and button in a row */
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+/* section/improvements — no card, 1120 column, three 320px columns 80px apart */
+.improvements {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.improvementsRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 320px));
+  gap: var(--space-10);
+}
+
+@media (max-width: 1179px) {
+  .improvementsRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-8);
+  }
+}
+
+@media (max-width: 1023px) {
+  .feature {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-8);
+    padding: var(--space-8);
+  }
+
+  .featureArt {
+    flex-basis: auto;
+  }
+
+  /* Title above the artwork once stacked, as in Ommej's project card. */
+  .summary {
+    order: -1;
+    flex-basis: auto;
+    max-width: 640px;
+  }
+
+  .intro {
+    flex-direction: column;
+  }
+
+  .meta {
+    flex-basis: auto;
+  }
+
+  .personas {
+    grid-template-columns: minmax(0, 480px);
+  }
+}
+
+@media (max-width: 767px) {
+  .feature {
+    gap: var(--space-6);
+    padding: var(--space-6) var(--space-5);
+  }
+
+  .featureTitle {
+    font-size: var(--text-stat);
+    line-height: var(--leading-tight);
+  }
+
+  .lead {
+    font-size: var(--text-body);
+  }
+
+  .improvementsRow {
+    grid-template-columns: 1fr;
+  }
+}

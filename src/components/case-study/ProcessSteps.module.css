@@ -140,13 +140,14 @@
 .wrap {
   display: flex;
   flex-direction: column;
-  align-items: center;
   gap: var(--space-6);
 }
 
 @media (max-width: 1179px) {
+  /* Same column as the stacked cards (the list keeps --space-7 on the left for the loops). */
   .foundation {
-    width: min(100%, 320px);
+    align-self: center;
+    width: min(100% - var(--space-7), 320px - var(--space-7));
     margin-left: var(--space-7);
   }
 }

@@ -2,7 +2,14 @@ import styles from './ProcessSteps.module.css';
 
 function IterateLoop() {
   return (
-    <svg className={styles.loop} viewBox="0 0 235 38" fill="none" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <svg
+      className={styles.loop}
+      viewBox="0 0 235 38"
+      fill="none"
+      preserveAspectRatio="none"
+      aria-hidden="true"
+      focusable="false"
+    >
       <g stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M227 2V20C227 29.3333 222.333 34 213 34H22C12.6667 34 8 29.3333 8 20V4" />
         <path d="M2.5 9.5L8 3.5L13.5 9.5" />
