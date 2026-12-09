@@ -20,6 +20,7 @@ export default function HomeHero() {
           <Button
             href={`#${anchors.projects}`}
             color="var(--black-gradient)"
+            hoverColor="var(--color-ink)"
             icon={<ArrowDownIcon size={24} />}
             onClick={(event) => {
               event.preventDefault();

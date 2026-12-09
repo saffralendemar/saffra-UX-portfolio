@@ -154,12 +154,12 @@
   pointer-events: none;
 }
 
-.contact:hover::after {
-  background: rgba(255, 255, 255, 0.12);
-}
-
-.contact:active::after {
-  background: rgba(255, 255, 255, 0.2);
+/* Hover: the gradient gives way to a solid black fill. */
+.contact:hover::after,
+.contact:active::after,
+.menuButton:hover::after,
+.menuButton:active::after {
+  background: var(--color-ink);
 }
 
 .contactLabel {
@@ -187,9 +187,22 @@
   border: 0;
   border-radius: var(--radius-pill);
   background: var(--header-button-bg);
+  position: relative;
+}
+
+.menuButton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: rgba(0, 0, 0, 0);
+  transition: background var(--duration-fast) var(--ease);
+  pointer-events: none;
 }
 
 .menuButton span {
+  position: relative;
+  z-index: 1;
   display: block;
   width: 18px;
   height: 1.5px;
