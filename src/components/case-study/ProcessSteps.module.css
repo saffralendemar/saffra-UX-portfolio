@@ -118,36 +118,8 @@
   }
 }
 
-/* foundation — a wide bar under the row that every step feeds into (e.g. Requirements). */
-.foundation {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  min-height: var(--space-10);
-  padding: var(--space-5) var(--space-6);
-  box-sizing: border-box;
-  border-radius: var(--radius-lg);
-  background: var(--case-accent-soft);
-  color: var(--color-ink);
-  font-family: var(--font-display);
-  font-weight: var(--weight-semibold);
-  font-size: var(--text-md);
-  line-height: var(--leading-relaxed);
-  text-align: center;
-}
-
 .wrap {
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
-}
-
-@media (max-width: 1179px) {
-  /* Same column as the stacked cards (the list keeps --space-7 on the left for the loops). */
-  .foundation {
-    align-self: center;
-    width: min(100% - var(--space-7), 320px - var(--space-7));
-    margin-left: var(--space-7);
-  }
 }

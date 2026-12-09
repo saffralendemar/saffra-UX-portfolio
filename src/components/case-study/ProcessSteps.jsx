@@ -22,11 +22,10 @@ function IterateLoop() {
  * ProcessSteps — the process/steps row of case-accent cards with arrows between them
  * (Figma card/process-step). Stacks vertically below 1180px.
  * steps: [{ label, loopsBack?, pending?, note? }] · `loopsBack` draws the iterate loop to the step before.
- * `foundation` is an optional wide bar under the row that every step feeds into.
  * `description` is read by screen readers in place of the arrows and loops.
  * `stepWidth` narrows the cards when there are more than five.
  */
-export default function ProcessSteps({ steps, foundation, description, stepWidth }) {
+export default function ProcessSteps({ steps, description, stepWidth }) {
   return (
     <div className={styles.wrap} style={stepWidth ? { '--step-width': stepWidth } : undefined}>
       <div className={styles.row}>
@@ -40,7 +39,6 @@ export default function ProcessSteps({ steps, foundation, description, stepWidth
           ))}
         </ol>
       </div>
-      {foundation && <p className={styles.foundation}>{foundation}</p>}
       {description && <p className="visually-hidden">{description}</p>}
     </div>
   );

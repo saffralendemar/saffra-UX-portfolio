@@ -17,7 +17,7 @@
 }
 
 .featureArt {
-  flex: 0 1 627px;
+  flex: 0 1 611px;
   min-width: 0;
 }
 
@@ -47,7 +47,20 @@
   line-height: var(--leading-relaxed);
 }
 
-/* solution/intro — text, then the 302px meta list, space-between */
+/* section/task — task row, then the key question centred between it and the process (100px each way) */
+.task {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-11);
+}
+
+.keyQuestion {
+  align-self: center;
+  max-width: 700px;
+  text-align: center;
+}
+
+/* task/intro — text, then the 302px meta list, space-between */
 .intro {
   display: flex;
   justify-content: space-between;
@@ -60,13 +73,6 @@
   flex-direction: column;
   gap: var(--space-5);
   max-width: 702px;
-}
-
-.introBody {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: var(--space-1);
 }
 
 .meta {
@@ -215,5 +221,9 @@
 
   .improvementsRow {
     grid-template-columns: 1fr;
+  }
+
+  .task {
+    gap: var(--space-9);
   }
 }

@@ -5,8 +5,7 @@
  */
 import { CaseStudyLayout } from '../../components/case-study';
 import Hero from './sections/Hero';
-import Challenge from './sections/Challenge';
-import Solution from './sections/Solution';
+import Task from './sections/Task';
 import Process from './sections/Process';
 import Discover from './sections/Discover';
 import Define from './sections/Define';
@@ -29,8 +28,7 @@ export default function CookieMonsterCaseStudy() {
     <CaseStudyLayout theme={theme}>
       <div className={styles.page}>
         <Hero />
-        <Challenge />
-        <Solution />
+        <Task />
         <Process />
         <Discover />
         <Define />

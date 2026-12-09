@@ -6,13 +6,13 @@ import DigitalSketches from '../artwork/DigitalSketches';
 import Wireflow from '../artwork/Wireflow';
 import styles from './sections.module.css';
 
-/** section/develop — physical and digital sketching, then the wireflows. */
+/** section/prototype (Ommej's Develop) — physical and digital sketching, then the wireflows. */
 export default function Develop() {
   return (
-    <section className={`${shared.panel} ${shared.sectionCard} ${styles.groupCard}`} aria-labelledby="cm-develop">
+    <section className={`${shared.panel} ${shared.sectionCard} ${styles.groupCard}`} aria-labelledby="cm-prototype">
       <div className={styles.group}>
-        <h2 id="cm-develop" className={shared.title}>
-          Develop
+        <h2 id="cm-prototype" className={shared.title}>
+          Prototype
         </h2>
         <div className={`${styles.block} ${styles.text}`}>
           <Eyebrow as="h3">Physical sketching</Eyebrow>
