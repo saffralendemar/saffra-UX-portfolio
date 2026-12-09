@@ -13,9 +13,9 @@ export default function Test() {
         <div className={styles.block}>
           <Eyebrow as="h3">Think out loud</Eyebrow>
           <p className={shared.body}>
-            As a designer it’s easy to become blinded by personal preferences. It’s important that the system meets the
-            user’s needs in order to be truly useful. Therefore a think out loud evaluation was conducted with multiple
-            (new) users to gather valuable insights for iteration.
+            A think out loud evaluation was conducted with the same three users as earlier and one new user, to gather
+            valuable insights for the last iteration. To avoid bias and improve validity, it would have been far better
+            to go with only new users, but the project was short.
           </p>
         </div>
         <div className={styles.block}>

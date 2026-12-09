@@ -115,18 +115,13 @@ export default function Define() {
         </ScrollFigure>
       </div>
 
-      <div className={shared.textRow}>
-        <div>
-          <Eyebrow as="h3">Requirements</Eyebrow>
-          <p className={shared.body}>
-            Throughout all the phases of the design process I extracted requirements, filtered them through the personas
-            and then prioritised them to align with the project timeline. Here are a few examples of the results:
-          </p>
-          <RequirementList items={REQUIREMENTS} />
-        </div>
-        <Callout eyebrow="Method" compact>
-          Requirements were extracted and filtered through the personas.
-        </Callout>
+      <div className={`${styles.block} ${styles.text}`}>
+        <Eyebrow as="h3">Requirements</Eyebrow>
+        <p className={shared.body}>
+          Throughout all the phases of the design process I extracted requirements, filtered them through the personas
+          and then prioritised them to align with the project timeline. Here are a few examples of the results:
+        </p>
+        <RequirementList items={REQUIREMENTS} />
       </div>
     </section>
   );
