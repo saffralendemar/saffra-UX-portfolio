@@ -11,6 +11,12 @@ import styles from './SiteHeader.module.css';
 const HOME_SECTIONS = [anchors.projects, anchors.about];
 
 /**
+ * Projects/About dropdowns (and the case-study list in the mobile menu). Switched off for now:
+ * the nav only links to the sections of the one-page home. Set to true to bring them back.
+ */
+const SHOW_DROPDOWNS = false;
+
+/**
  * Fixed global header, matching the Figma Nav component.
  *
  * At the top of the page it is a full-width, transparent bar. After ~100px of scroll it morphs
@@ -119,12 +125,39 @@ export default function SiteHeader() {
         <div className={styles.end}>
           <nav className={styles.nav} aria-label="Main">
             <ul className={styles.links}>
-              <li>
-                <NavDropdown label="Projects" items={projectsMenu} active={active === 'projects'} />
-              </li>
-              <li>
-                <NavDropdown label="About" items={aboutMenu} active={active === 'about'} />
-              </li>
+              {SHOW_DROPDOWNS ? (
+                <>
+                  <li>
+                    <NavDropdown label="Projects" items={projectsMenu} active={active === 'projects'} />
+                  </li>
+                  <li>
+                    <NavDropdown label="About" items={aboutMenu} active={active === 'about'} />
+                  </li>
+                </>
+              ) : (
+                <>
+                  <li>
+                    <a
+                      href={`/#${anchors.projects}`}
+                      className={styles.label}
+                      data-active={active === 'projects' || undefined}
+                      onClick={toSection(anchors.projects, '/')}
+                    >
+                      Projects
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href={`/#${anchors.about}`}
+                      className={styles.label}
+                      data-active={active === 'about' || undefined}
+                      onClick={toSection(anchors.about, '/')}
+                    >
+                      About
+                    </a>
+                  </li>
+                </>
+              )}
               <li>
                 <a href={site.resumeUrl} className={styles.label} {...resumeLinkProps}>
                   Resume
@@ -159,23 +192,36 @@ export default function SiteHeader() {
               >
                 Projects
               </a>
-              <ul className={styles.mobileSub}>
-                {projectItems.map((item) => (
-                  <li key={item.key}>
-                    <NavItem item={item} className={styles.mobileItem} onNavigate={() => setMenuOpen(false)} />
-                  </li>
-                ))}
-              </ul>
+              {SHOW_DROPDOWNS && (
+                <ul className={styles.mobileSub}>
+                  {projectItems.map((item) => (
+                    <li key={item.key}>
+                      <NavItem item={item} className={styles.mobileItem} onNavigate={() => setMenuOpen(false)} />
+                    </li>
+                  ))}
+                </ul>
+              )}
             </li>
             <li className={styles.mobileEntry}>
-              <Link
-                to="/about"
-                className={styles.mobileLabel}
-                aria-current={pathname === '/about' ? 'page' : undefined}
-                onClick={() => setMenuOpen(false)}
-              >
-                About
-              </Link>
+              {SHOW_DROPDOWNS ? (
+                <Link
+                  to="/about"
+                  className={styles.mobileLabel}
+                  aria-current={pathname === '/about' ? 'page' : undefined}
+                  onClick={() => setMenuOpen(false)}
+                >
+                  About
+                </Link>
+              ) : (
+                <a
+                  href={`/#${anchors.about}`}
+                  className={styles.mobileLabel}
+                  aria-current={active === 'about' ? 'true' : undefined}
+                  onClick={toSection(anchors.about, '/')}
+                >
+                  About
+                </a>
+              )}
             </li>
             <li className={styles.mobileEntry}>
               <a href={site.resumeUrl} className={styles.mobileLabel} {...resumeLinkProps}>
