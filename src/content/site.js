@@ -6,7 +6,7 @@
 export const site = {
   name: 'Saffra Lendemar',
   title: 'Saffra Lendemar – UX/UI Designer',
-  resumeUrl: 'https://drive.google.com/file/d/1B1VU63jk5BlhXbygPvvRh_gvNm3BQ6OR/view?usp=sharing',
+  resumeUrl: 'https://drive.google.com/file/d/1mbzLNJ6GFMBL2Nwx_b0zSY0_V2uLxFOZ/view?usp=sharing',
   linkedInUrl: 'https://www.linkedin.com/in/saffra-lendemar',
   email: 'Saffra.lendemar@zoho.com',
   phone: '+46 767 91 11 49',
@@ -33,9 +33,9 @@ export const about = {
   title: 'About',
   lead: "I'm a product and UX/UI designer with a creative technologist edge. Focused on health and wellbeing, and on making a meaningful difference in people's lives through design.",
   stats: [
-    { value: '2.5 yrs', label: 'Product / UX/UI Design' },
+    { value: '2 yrs', label: 'Product / UX/UI Design' },
     { value: '2 yrs', label: 'Web design' },
-    { value: '5 yrs', label: 'In startups' },
+    { value: '5.5 yrs', label: 'In startups' },
   ],
   tools: [
     {
@@ -112,7 +112,7 @@ export const experience = [
 export const education = [
   { role: 'UX Upskill Program', org: 'Hyper Island', dates: 'Ongoing' },
   { role: 'Introduction to e-Health', org: 'Lund University', dates: '2026' },
-  { role: 'CAD Basics', org: 'Lund University', dates: '2025' },
+  { role: 'Introduction to CAD', org: 'University of Skövde', dates: '2025' },
   { role: 'BSc Interaction Design', org: 'Linnaeus University', dates: '2023 – 2025' },
 ];
 

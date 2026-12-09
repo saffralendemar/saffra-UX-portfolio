@@ -13,7 +13,7 @@ function Item({ role, roleNote, org, dates, description }) {
           {role}
           {roleNote && <span className={styles.roleNote}> {roleNote}</span>}
         </h3>
-        <p className={styles.dates}>{dates}</p>
+        {dates && <p className={styles.dates}>{dates}</p>}
       </div>
       <p className={styles.org}>{org}</p>
       {description && <p className={styles.description}>{description}</p>}

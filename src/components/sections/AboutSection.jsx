@@ -28,7 +28,7 @@ export default function AboutSection({ id, headingLevel = 2 }) {
               creating interfaces that look good while feeling clear and intuitive. However, if I must choose, I design
               more for “of course” rather than “wow”. I&apos;m just as interested in what&apos;s underneath: the logic
               and systems. A growing interest in frontend also means I now build some of my own designs. I use AI where
-              it makes the work better (like coding this portfolio!), not just faster. And I know when to leave it out.
+              it makes the work better (like coding this portfolio!), not just faster.
               The tricky part today is figuring out if we <em>should</em> build something, not if we can. And
               that&apos;s where I&apos;m at my best.
             </p>
