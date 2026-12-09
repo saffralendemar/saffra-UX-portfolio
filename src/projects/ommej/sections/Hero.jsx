@@ -2,7 +2,7 @@ import Button from '../../../components/ui/Button';
 import { ExternalLinkIcon } from '../../../components/ui/icons';
 import { MetaList, StatCard, Eyebrow } from '../../../components/case-study';
 import OmmejLogomark from '../artwork/OmmejLogomark';
-import shared from './shared.module.css';
+import shared from '../../../components/case-study/CaseLayout.module.css';
 import styles from './Hero.module.css';
 
 function Logo() {

@@ -1,6 +1,6 @@
 import { Eyebrow } from '../../../components/case-study';
 import { Tag } from '../../../components/ui/Tag';
-import shared from './shared.module.css';
+import shared from '../../../components/case-study/CaseLayout.module.css';
 import styles from './SolutionDeepDive.module.css';
 
 const SHIPPED = [

@@ -1,8 +1,8 @@
 import { Callout, Eyebrow } from '../../../components/case-study';
 import AiTag from './AiTag';
-import Media from './Media';
-import ScrollFigure from './ScrollFigure';
-import shared from './shared.module.css';
+import Media from '../../../components/media/Media';
+import ScrollFigure from '../../../components/case-study/ScrollFigure';
+import shared from '../../../components/case-study/CaseLayout.module.css';
 import styles from './Define.module.css';
 
 const ROLES = [

@@ -32,6 +32,7 @@
   --color-status-ink: #2b3070;
   --color-flow-primary: #9b6bf2;
   --color-flow-success: #66d575;
+  --color-cookiemonster-accent: #99c8ff;
 
   /* Gradients */
   --gradient-home-hero: linear-gradient(130.13deg, rgb(143, 225, 208) 10%, rgb(171, 171, 231) 100%);
@@ -39,6 +40,7 @@
   --gradient-persona-card: linear-gradient(-53.3266deg, rgb(49, 49, 49) 23.475%, rgb(0, 0, 0) 76.525%);
   --gradient-section-card: linear-gradient(180deg, #ffffff 0%, rgba(249, 247, 246, 0) 70%, rgba(249, 247, 246, 0) 80%, #ffffff 100%);
   --gradient-hero-card: linear-gradient(180deg, #ffffff 0%, rgba(249, 247, 246, 0) 84%);
+  --gradient-cookiemonster: linear-gradient(-76.6493deg, rgb(153, 200, 255) 35.279%, rgb(93, 151, 219) 98.095%);
   --black-gradient: linear-gradient(0deg, #000000 0%, #313131 100%);
 
   /* Typography */
