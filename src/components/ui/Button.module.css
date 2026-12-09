@@ -39,11 +39,11 @@
 }
 
 .button:hover::after {
-  background: rgba(0, 0, 0, 0.12);
+  background: var(--button-hover-bg, rgba(0, 0, 0, 0.12));
 }
 
 .button:active::after {
-  background: rgba(0, 0, 0, 0.22);
+  background: var(--button-hover-bg, rgba(0, 0, 0, 0.22));
 }
 
 .button > * {

@@ -10,6 +10,8 @@ import styles from './Button.module.css';
  *  - "link"       Figma "text-link": no fill, link colour
  *  - "soft"       translucent black soft-light fill on a coloured background (hero / project cards)
  * size: "md" (18px label) | "sm" (14px label, 45px tall — header / inline actions)
+ * hoverColor: optional solid fill shown on hover/press instead of the default darkening overlay
+ *   (e.g. black-gradient buttons turn solid black).
  *
  * Without `to`, `href` or `onClick` it renders a non-interactive <span> with the same
  * styling (used where the original design has a button with no destination yet).
@@ -21,6 +23,7 @@ export default function Button({
   size = 'md',
   color,
   textColor,
+  hoverColor,
   icon,
   iconPosition = 'end',
   className,
@@ -29,7 +32,12 @@ export default function Button({
   ...rest
 }) {
   const classes = [styles.button, styles[variant], styles[size], className].filter(Boolean).join(' ');
-  const inlineStyle = { ...(color && { '--button-bg': color }), ...(textColor && { '--button-ink': textColor }), ...style };
+  const inlineStyle = {
+    ...(color && { '--button-bg': color }),
+    ...(textColor && { '--button-ink': textColor }),
+    ...(hoverColor && { '--button-hover-bg': hoverColor }),
+    ...style,
+  };
   const content = (
     <>
       {variant === 'soft' && <span aria-hidden="true" className={styles.softFill} />}

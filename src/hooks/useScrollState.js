@@ -5,9 +5,10 @@ import { useEffect, useState } from 'react';
  *  - `pastHero`: the element with id `heroId` has scrolled under the fixed header
  *    (falls back to "has scrolled at all" when there's no hero).
  *  - `active`: which of `sectionIds` the viewport is in (checked with a 120px offset).
+ *  - `floating`: the page has scrolled more than `floatAt` px (the header morphs into a pill).
  */
-export function useScrollState({ heroId, sectionIds = [], headerHeight = 93 }) {
-  const [state, setState] = useState({ pastHero: false, active: null });
+export function useScrollState({ heroId, sectionIds = [], headerHeight = 93, floatAt = 100 }) {
+  const [state, setState] = useState({ pastHero: false, active: null, floating: false });
   const sectionKey = sectionIds.join('|');
 
   useEffect(() => {
@@ -21,7 +22,12 @@ export function useScrollState({ heroId, sectionIds = [], headerHeight = 93 }) {
         const el = document.getElementById(id);
         if (el && y >= el.getBoundingClientRect().top + window.scrollY) active = id;
       }
-      setState((prev) => (prev.pastHero === pastHero && prev.active === active ? prev : { pastHero, active }));
+      const floating = window.scrollY > floatAt;
+      setState((prev) =>
+        prev.pastHero === pastHero && prev.active === active && prev.floating === floating
+          ? prev
+          : { pastHero, active, floating },
+      );
     };
     update();
     window.addEventListener('scroll', update, { passive: true });
@@ -30,7 +36,7 @@ export function useScrollState({ heroId, sectionIds = [], headerHeight = 93 }) {
       window.removeEventListener('scroll', update);
       window.removeEventListener('resize', update);
     };
-  }, [heroId, sectionKey, headerHeight]);
+  }, [heroId, sectionKey, headerHeight, floatAt]);
 
   return state;
 }

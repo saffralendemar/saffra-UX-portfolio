@@ -1,39 +1,75 @@
-/* Figma Nav: a floating pill bar. "Default" has no fill; "Scroll" is white. */
+/*
+ * Figma Nav. Two states:
+ *  - top: a full-width transparent bar with roomy padding;
+ *  - [data-floating] (after ~100px of scroll): a narrower, shorter white pill 16px from the top.
+ * The header is fixed, so the morph never moves page content. The white fill, radius and shadow
+ * live on .barBg (opacity only); the bar itself animates max-width and padding.
+ */
 .header {
   --header-ink: var(--color-ink);
   --header-button-bg: var(--black-gradient);
   --header-button-ink: var(--color-ink-inverse);
+  --header-morph: var(--duration-slow) var(--ease-spring);
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   z-index: 1000;
-  height: var(--header-height);
-  padding: var(--space-3) var(--page-gutter);
+  padding-top: 0;
   box-sizing: border-box;
   pointer-events: none;
+  transition: padding-top var(--header-morph);
+}
+
+.header[data-floating] {
+  padding-top: var(--space-4);
 }
 
 .bar {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: var(--space-4);
   width: 100%;
-  max-width: var(--panel-width);
-  height: 100%;
+  max-width: 100%;
   margin: 0 auto;
-  padding: var(--space-3) 14px var(--space-3) 20px;
+  padding: var(--space-6) var(--space-6) var(--space-5);
   box-sizing: border-box;
   border-radius: var(--radius-pill);
-  background-color: transparent;
   -webkit-backdrop-filter: blur(var(--blur-glass));
   backdrop-filter: blur(var(--blur-glass));
   pointer-events: auto;
-  transition: background-color var(--duration-base) var(--ease);
+  transition:
+    max-width var(--header-morph),
+    padding var(--header-morph);
 }
 
-.header[data-scrolled] .bar {
+.header[data-floating] .bar {
+  max-width: min(var(--page-max-width), calc(100% - 2 * var(--page-gutter)));
+  padding: var(--space-3) 14px var(--space-3) 20px;
+}
+
+/* The pill's fill: fades in with the radius and shadow, behind the bar's content. */
+.barBg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 0;
   background-color: var(--color-bg);
+  box-shadow: none;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity var(--duration-slow) var(--ease),
+    border-radius var(--header-morph),
+    box-shadow var(--duration-slow) var(--ease);
+}
+
+.header[data-floating] .barBg {
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-card);
+  opacity: 1;
 }
 
 .home {
@@ -41,13 +77,20 @@
   flex-shrink: 0;
   align-items: center;
   gap: var(--space-3);
+  border-radius: var(--radius-sm);
   color: var(--header-ink);
   text-decoration: none;
   transition: color var(--duration-base) var(--ease);
 }
 
+.end {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
 .nav {
-  display: none;
+  display: flex;
   align-items: center;
   gap: var(--space-7);
 }
@@ -56,12 +99,14 @@
   display: flex;
   align-items: center;
   gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .label {
+  border-radius: var(--radius-sm);
   padding: var(--space-1) var(--space-2);
-  border: 0;
-  background: none;
   color: var(--header-ink);
   font-family: var(--font-display);
   font-weight: var(--weight-semibold);
@@ -109,12 +154,12 @@
   pointer-events: none;
 }
 
-.contact:hover::after {
-  background: rgba(255, 255, 255, 0.12);
-}
-
-.contact:active::after {
-  background: rgba(255, 255, 255, 0.2);
+/* Hover: the gradient gives way to a solid black fill. */
+.contact:hover::after,
+.contact:active::after,
+.menuButton:hover::after,
+.menuButton:active::after {
+  background: var(--color-ink);
 }
 
 .contactLabel {
@@ -128,65 +173,191 @@
   white-space: nowrap;
 }
 
+/* Two-line menu icon that morphs into an X (lines rotate ±45°). */
 .menuButton {
-  display: flex;
+  display: none;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 5px;
   width: 44px;
   height: 44px;
+  flex-shrink: 0;
   padding: 0;
   border: 0;
   border-radius: var(--radius-pill);
   background: var(--header-button-bg);
+  position: relative;
+}
+
+.menuButton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: rgba(0, 0, 0, 0);
+  transition: background var(--duration-fast) var(--ease);
+  pointer-events: none;
 }
 
 .menuButton span {
+  position: relative;
+  z-index: 1;
   display: block;
   width: 18px;
   height: 1.5px;
   border-radius: 1px;
   background: var(--header-button-ink);
+  transition: transform var(--duration-base) var(--ease-spring);
 }
 
+.header[data-menu-open] .menuButton span:first-child {
+  transform: translateY(3.25px) rotate(45deg);
+}
+
+.header[data-menu-open] .menuButton span:last-child {
+  transform: translateY(-3.25px) rotate(-45deg);
+}
+
+/* Mobile menu: drops down from the pill (fade + 8px slide, same easing as the dropdowns). */
 .mobileMenu {
   position: absolute;
-  top: var(--header-height);
-  left: var(--page-gutter);
-  right: var(--page-gutter);
+  top: calc(100% + var(--space-2));
+  left: 0;
+  right: 0;
+  display: none;
+  max-height: calc(100dvh - var(--header-height) - var(--space-5));
+  overflow-y: auto;
   border-radius: var(--radius-xl);
   background-color: var(--color-bg);
   box-shadow: var(--shadow-card-hover);
-  pointer-events: auto;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(calc(-1 * var(--space-2)));
+  transition:
+    opacity var(--duration-fast) var(--ease),
+    visibility 0s linear var(--duration-fast),
+    transform 0s linear var(--duration-fast);
 }
 
-.mobileLinks {
+.mobileMenu[data-open] {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition:
+    opacity var(--duration-slow) var(--ease),
+    visibility 0s,
+    transform var(--duration-slow) var(--ease-spring);
+}
+
+.mobileList {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: var(--space-4);
-  padding: var(--space-5);
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-4);
+  list-style: none;
 }
 
-/* Phones: a slimmer bar so the header takes less of the screen. */
+.mobileEntry {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobileLabel {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  text-decoration: none;
+  transition: background-color var(--duration-fast) var(--ease);
+}
+
+.mobileSub {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mobileLabel:hover,
+.mobileItem:hover {
+  background-color: var(--color-tag-bg);
+  color: var(--color-ink);
+}
+
+.mobileItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3) var(--space-2) var(--space-5);
+  border-radius: var(--radius-md);
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: background-color var(--duration-fast) var(--ease);
+}
+
+/* Below 768px the menu button takes over from the links; Contact me stays visible. */
 @media (max-width: 767px) {
-  .header {
-    padding: var(--space-2) var(--space-4);
+  .bar {
+    padding: var(--space-4) var(--page-gutter) var(--space-3);
   }
 
-  .bar {
+  .header[data-floating] {
+    padding-top: var(--space-2);
+  }
+
+  .header[data-floating] .bar {
+    max-width: calc(100% - 2 * var(--space-4));
     padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
   }
-}
 
-@media (min-width: 768px) {
-  .nav {
+  .links {
+    display: none;
+  }
+
+  /* With Contact me kept next to the menu button there's no room for the name; the logomark
+     stays and the link keeps its accessible name. */
+  .home > :last-child {
+    display: none;
+  }
+
+  .menuButton {
     display: flex;
   }
 
-  .menuButton,
   .mobileMenu {
-    display: none;
+    display: block;
+  }
+}
+
+/* Reduced motion: no spring, no slide, no geometry animation; states switch with a short fade. */
+@media (prefers-reduced-motion: reduce) {
+  .header,
+  .bar,
+  .menuButton span {
+    transition: none !important;
+  }
+
+  .barBg {
+    transition: opacity var(--duration-fast) var(--ease) !important;
+  }
+
+  .mobileMenu,
+  .mobileMenu[data-open] {
+    transform: none;
+    transition:
+      opacity var(--duration-fast) var(--ease),
+      visibility 0s linear var(--duration-fast) !important;
+  }
+
+  .mobileMenu[data-open] {
+    transition:
+      opacity var(--duration-fast) var(--ease),
+      visibility 0s !important;
   }
 }
