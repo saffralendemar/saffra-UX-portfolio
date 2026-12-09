@@ -1,12 +1,12 @@
-/* section/outside-work — the same container as section/contact (bg-muted, radius-3xl,
-   padding 120 / 80), 64 between the text and the photos */
+/* section/outside-work (Figma 217:3491) — bg-subtle, radius-3xl, padding 80,
+   64 between the text and the photos */
 .section {
   display: flex;
   flex-direction: column;
   gap: var(--space-9);
-  padding: var(--space-12) var(--space-10);
+  padding: var(--space-10);
   border-radius: var(--radius-3xl);
-  background: var(--color-bg-muted);
+  background: var(--color-bg-subtle);
 }
 
 /* 40 between heading and body; body max 742px */
@@ -32,10 +32,10 @@
   border-radius: var(--radius-2xl);
 }
 
-/* Below 1200px: less space around the content, as in the contact section. */
+/* Below 1200px: less space around the content. */
 @media (max-width: 1199px) {
   .section {
-    padding: var(--space-10) var(--space-8);
+    padding: var(--space-8);
   }
 }
 

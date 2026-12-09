@@ -2,8 +2,8 @@ import { outsideWork } from '../../content/site';
 import shared from './shared.module.css';
 import styles from './OutsideWorkSection.module.css';
 
-/** section/outside-work (Figma 217:3491) — a short story and three photos, in the
- * same muted, rounded container as the contact section. */
+/** section/outside-work (Figma 217:3491) — a short story and three photos in a
+ * rounded bg-subtle container. */
 export default function OutsideWorkSection() {
   return (
     <section className={`${shared.panel} ${styles.section}`} aria-labelledby="outside-work-title">
