@@ -10,7 +10,7 @@
   align-items: center;
   justify-content: center;
   gap: var(--space-11);
-  padding: var(--space-11) var(--space-10);
+  padding: var(--space-12) var(--space-10);
   overflow: hidden;
   box-sizing: border-box;
   border-radius: var(--radius-2xl);
