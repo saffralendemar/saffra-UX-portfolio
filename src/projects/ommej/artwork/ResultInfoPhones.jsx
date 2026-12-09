@@ -1666,7 +1666,7 @@ function Frame151() {
   return (
     <div className="relative shrink-0 w-[136.67px]">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex gap-[9.141px] items-start relative size-full">
-        <p className="[word-break:break-word] font-['Inter',sans-serif] font-[400] font-normal leading-[15.472px] not-italic relative shrink-0 text-[#1f2340] text-[10.315px] text-center tracking-[0.0302px] whitespace-nowrap">💬</p>
+        <p className="[word-break:break-word] font-['Poppins',sans-serif] font-[400] font-normal leading-[15.472px] not-italic relative shrink-0 text-[#1f2340] text-[10.315px] text-center tracking-[0.0302px] whitespace-nowrap">💬</p>
         <Container55 />
       </div>
     </div>
@@ -1686,7 +1686,7 @@ function Frame152() {
   return (
     <div className="relative shrink-0">
       <div className="[word-break:break-word] bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex gap-[9.141px] items-start not-italic relative size-full">
-        <p className="font-['Inter',sans-serif] font-[400] font-normal leading-[15.472px] relative shrink-0 text-[#1f2340] text-[10.315px] tracking-[0.0302px] whitespace-nowrap">🔒</p>
+        <p className="font-['Poppins',sans-serif] font-[400] font-normal leading-[15.472px] relative shrink-0 text-[#1f2340] text-[10.315px] tracking-[0.0302px] whitespace-nowrap">🔒</p>
         <Container56 />
       </div>
     </div>
@@ -1714,7 +1714,7 @@ function Frame153() {
   return (
     <div className="relative shrink-0 w-[136.67px]">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex gap-[9.141px] items-start relative size-full">
-        <p className="[word-break:break-word] font-['Inter',sans-serif] font-[400] font-normal leading-[15.472px] not-italic relative shrink-0 text-[#1f2340] text-[10.315px] text-center tracking-[0.0302px] whitespace-nowrap">🤝</p>
+        <p className="[word-break:break-word] font-['Poppins',sans-serif] font-[400] font-normal leading-[15.472px] not-italic relative shrink-0 text-[#1f2340] text-[10.315px] text-center tracking-[0.0302px] whitespace-nowrap">🤝</p>
         <Container57 />
       </div>
     </div>
@@ -1742,7 +1742,7 @@ function Frame154() {
   return (
     <div className="relative shrink-0 w-[136.67px]">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex gap-[9.141px] items-start relative size-full">
-        <p className="[word-break:break-word] font-['Inter',sans-serif] font-[400] font-normal leading-[15.472px] not-italic relative shrink-0 text-[#1f2340] text-[10.315px] text-center tracking-[0.0302px] whitespace-nowrap">💙</p>
+        <p className="[word-break:break-word] font-['Poppins',sans-serif] font-[400] font-normal leading-[15.472px] not-italic relative shrink-0 text-[#1f2340] text-[10.315px] text-center tracking-[0.0302px] whitespace-nowrap">💙</p>
         <Container58 />
       </div>
     </div>
