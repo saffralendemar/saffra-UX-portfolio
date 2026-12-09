@@ -1,3 +1,4 @@
+import Media from '../../../components/media/Media';
 import shared from '../../../components/case-study/CaseLayout.module.css';
 import styles from './sections.module.css';
 
@@ -6,13 +7,13 @@ export default function Hero() {
   return (
     <header className={`${shared.panel} ${styles.feature}`}>
       <div className={styles.featureArt}>
-        <img
-          className={shared.image}
+        {/* Home card mockup at 1.25× its card size; box is the browser window, bleed its baked-in shadow. */}
+        <Media
           src="/images/home/mockup-cookiemonster.webp"
-          width="1222"
-          height="918"
+          box={{ width: 466, height: 314 }}
+          bleed={[29, 270, 231, 27.5]}
           alt="The CookieMonster welcome dialog over a shopping website in a browser window"
-          fetchPriority="high"
+          loading="eager"
         />
       </div>
       <div className={styles.summary}>

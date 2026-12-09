@@ -4,20 +4,21 @@
  * Tokens only — mirrors the Ommej case (Figma page/case-ommej/V3).
  */
 
-/* hero/feature — case-gradient title card: artwork left, summary right (like card/project-feature) */
+/* hero/feature — case-gradient title card: mockup and summary centred side by side (like card/project-feature) */
 .feature {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: var(--space-10);
-  padding: var(--space-10) var(--space-12) var(--space-10) var(--space-10);
+  justify-content: center;
+  gap: var(--space-11);
+  padding: var(--space-11) var(--space-10);
+  overflow: hidden;
   box-sizing: border-box;
   border-radius: var(--radius-2xl);
   background: var(--case-gradient);
 }
 
 .featureArt {
-  flex: 0 1 611px;
+  flex: 0 1 466px;
   min-width: 0;
 }
 
