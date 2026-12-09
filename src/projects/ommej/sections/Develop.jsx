@@ -72,8 +72,7 @@ export default function Develop() {
         <ScrollFigure label="Mid-fidelity prototype screens (scrollable)" minWidth="760px">
           <Media
             src="/images/ommej/prototype-screens.webp"
-            box={{ width: 1089.5, height: 391 }}
-            bleed={[8, 7, 23, 29.5]}
+            box={{ width: 1126, height: 422 }}
             alt="Five mid-fidelity prototype screens: “How are you, really?”, “A step towards getting help” with a video for invited children, a sample mood question, “Are you new here?” with sign-up or log-in, and the invitation asking to see the child's answers."
           />
         </ScrollFigure>

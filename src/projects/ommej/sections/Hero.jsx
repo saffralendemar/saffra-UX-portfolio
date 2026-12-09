@@ -62,7 +62,7 @@ export default function Hero() {
             ]}
           />
           <ul className={styles.stats}>
-            <StatCard as="li" value="2700" label="user accounts" />
+            <StatCard as="li" value="2000" label="user accounts" />
             <StatCard
               as="li"
               value={<>8<span aria-hidden="true"> → </span><span className="visually-hidden"> to </span>13</>}
