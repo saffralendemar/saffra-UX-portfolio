@@ -13,6 +13,8 @@ import Define from './sections/Define';
 import Develop from './sections/Develop';
 import Test from './sections/Test';
 import SolutionDeepDive from './sections/SolutionDeepDive';
+import AiConsiderations from './sections/AiConsiderations';
+import Improvements from './sections/Improvements';
 import styles from './CaseStudy.module.css';
 
 const theme = { accent: '#b0b6f7', highlight: 'var(--color-brand)', background: 'var(--color-bg-page)' };
@@ -29,6 +31,8 @@ function AShorterWayIn() {
       <Develop />
       <Test />
       <SolutionDeepDive />
+      <AiConsiderations />
+      <Improvements />
     </div>
   );
 }
