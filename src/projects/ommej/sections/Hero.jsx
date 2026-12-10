@@ -26,9 +26,7 @@ export default function Hero() {
         <div className={styles.main}>
           <div className={styles.intro}>
             <p className={shared.body}>
-              Ommej, a BTG company, helps Swedish municipalities prevent mental health problems among children and young
-              people. Children answer adaptive questions about their life and wellbeing in the app, and professionals use
-              the admin system to understand their needs and risks and make better decisions.
+              Ommej, a BTG company, helps Swedish municipalities prevent mental health problems among children and young people. Children answer adaptive questions about their life and wellbeing in the app, and professionals use the admin system to understand their needs and risks and make better decisions.
             </p>
             <Button
               href="https://www.ommej.se"
@@ -62,7 +60,7 @@ export default function Hero() {
             ]}
           />
           <ul className={styles.stats}>
-            <StatCard as="li" value="2000" label="user accounts" />
+            <StatCard as="li" value="2400" label="user accounts" />
             <StatCard
               as="li"
               value={<>8<span aria-hidden="true"> → </span><span className="visually-hidden"> to </span>13</>}

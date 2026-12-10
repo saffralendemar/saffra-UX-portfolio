@@ -39,13 +39,7 @@ export default function Solution() {
           <div className={styles.body}>
             <div className={styles.paragraphs}>
               <p className={shared.body}>
-                To help more children join, ideally during the meeting with their social worker, we added a QR code that
-                works in the office and in the field. I also made email and text invitations clearer and put invitation
-                options up front in admin.
-              </p>
-              <p className={shared.body}>
-                For children, I added a short web onboarding, split sign-up and login, and moved profile setup to later.
-                The invitation is now 7 clicks away instead of 15.
+                To help more children join, we added a short web onboarding that explains what Ommej is, a seperate sign-up and log-in, and moved profile setup until after the invitation. Reaching the invitation now takes 7 clicks instead of 15. For social workers, the invitation options were moved up front in admin, emails and texts became clearer, and a new QR code lets them invite a child on the spot, at the office or on a home visit.
               </p>
             </div>
             <Button
