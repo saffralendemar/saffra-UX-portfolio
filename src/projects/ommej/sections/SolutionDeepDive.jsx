@@ -66,7 +66,7 @@ export default function SolutionDeepDive() {
             Solution <span className={shared.titleAside}>(a deep dive)</span>
           </h3>
           <p className={shared.body}>
-            Six changes was shipped in 2026. The usability tests pointed to three more, but budget put further
+            Six changes were shipped in 2026. The usability tests pointed to three more, but budget put further
             development on hold, so I've presented them as proposals.
           </p>
         </div>
