@@ -1,0 +1,60 @@
+.button {
+  position: fixed;
+  right: var(--space-5);
+  bottom: calc(var(--space-5) + var(--lift, 0px));
+  z-index: 900; /* under the site header */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--color-bg);
+  color: var(--color-ink);
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition:
+    opacity var(--duration-base) var(--ease),
+    visibility var(--duration-base) var(--ease),
+    transform var(--duration-fast) var(--ease),
+    box-shadow var(--duration-fast) var(--ease);
+}
+
+.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.visible:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.ring {
+  position: absolute;
+  inset: 0;
+  transform: rotate(-90deg); /* progress starts at 12 o'clock */
+}
+
+.progress {
+  stroke: var(--color-ink);
+  stroke-width: 3.5; /* in the 60-unit viewBox: 2.8px on the 48px button */
+  stroke-linecap: round;
+}
+
+.arrow {
+  transform: rotate(180deg);
+}
+
+/* Laptop and larger only: hidden on phones and tablets. */
+@media (max-width: 1023px) {
+  .button {
+    display: none;
+  }
+}

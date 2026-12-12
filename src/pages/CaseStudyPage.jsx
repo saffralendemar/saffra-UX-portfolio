@@ -1,5 +1,6 @@
 import { Suspense } from 'react';
 import { useParams } from 'react-router-dom';
+import BackToTop from '../components/case-study/BackToTop';
 import PageMeta from '../components/layout/PageMeta';
 import ContactSection from '../components/sections/ContactSection';
 import { getProject } from '../projects';
@@ -20,6 +21,7 @@ export default function CaseStudyPage() {
         <CaseStudy project={project} />
       </Suspense>
       <ContactSection />
+      <BackToTop />
     </div>
   );
 }
