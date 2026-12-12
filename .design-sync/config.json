@@ -1,0 +1,80 @@
+{
+  "pkg": "saffra-ux-portfolio",
+  "globalName": "Portfolio",
+  "shape": "package",
+  "buildCmd": "npx vite build --config .design-sync/lib-build/vite.config.mjs",
+  "srcDir": "src",
+  "cssEntry": ".design-sync/dist/style.css",
+  "componentSrcMap": {
+    "Button": "src/components/ui/Button.jsx",
+    "ChevronLeftIcon": "src/components/ui/icons.jsx",
+    "ChevronLeftBoldIcon": "src/components/ui/icons.jsx",
+    "ExternalLinkIcon": "src/components/ui/icons.jsx",
+    "ArrowDownIcon": "src/components/ui/icons.jsx",
+    "PlayIcon": "src/components/ui/icons.jsx",
+    "MagnifierIcon": "src/components/ui/icons.jsx",
+    "EyeIcon": "src/components/ui/icons.jsx",
+    "CompassIcon": "src/components/ui/icons.jsx",
+    "PencilIcon": "src/components/ui/icons.jsx",
+    "MobileIcon": "src/components/ui/icons.jsx",
+    "BrainIcon": "src/components/ui/icons.jsx",
+    "CopyIcon": "src/components/ui/icons.jsx",
+    "Chevron": "src/components/navigation/Chevron.jsx",
+    "Layout": "src/components/layout/Layout.jsx",
+    "CaseStudyPage": "src/pages/CaseStudyPage.jsx",
+    "MemoryRouter": null,
+    "Routes": null,
+    "Route": null
+  },
+  "dtsPropsFor": {
+    "ChevronLeftIcon": "/** Pixel size of the square icon. Default 24. */\n  size?: number;\n  /** Accessible name. Without it the icon is decorative (aria-hidden). */\n  title?: string;\n  className?: string;",
+    "ChevronLeftBoldIcon": "/** Pixel size of the square icon. Default 24. */\n  size?: number;\n  /** Accessible name. Without it the icon is decorative (aria-hidden). */\n  title?: string;\n  className?: string;",
+    "ExternalLinkIcon": "/** Pixel size of the square icon. Default 24. */\n  size?: number;\n  /** Accessible name. Without it the icon is decorative (aria-hidden). */\n  title?: string;\n  className?: string;",
+    "ArrowDownIcon": "/** Pixel size of the square icon. Default 24. */\n  size?: number;\n  /** Accessible name. Without it the icon is decorative (aria-hidden). */\n  title?: string;\n  className?: string;",
+    "PlayIcon": "/** Pixel size of the square icon. Default 24. */\n  size?: number;\n  /** Accessible name. Without it the icon is decorative (aria-hidden). */\n  title?: string;\n  className?: string;",
+    "MagnifierIcon": "/** Pixel size of the square icon. Default 24. */\n  size?: number;\n  /** Accessible name. Without it the icon is decorative (aria-hidden). */\n  title?: string;\n  className?: string;",
+    "EyeIcon": "/** Pixel size of the square icon. Default 24. */\n  size?: number;\n  /** Accessible name. Without it the icon is decorative (aria-hidden). */\n  title?: string;\n  className?: string;",
+    "CompassIcon": "/** Pixel size of the square icon. Default 24. */\n  size?: number;\n  /** Accessible name. Without it the icon is decorative (aria-hidden). */\n  title?: string;\n  className?: string;",
+    "PencilIcon": "/** Pixel size of the square icon. Default 24. */\n  size?: number;\n  /** Accessible name. Without it the icon is decorative (aria-hidden). */\n  title?: string;\n  className?: string;",
+    "MobileIcon": "/** Pixel size of the square icon. Default 24. */\n  size?: number;\n  /** Accessible name. Without it the icon is decorative (aria-hidden). */\n  title?: string;\n  className?: string;",
+    "BrainIcon": "/** Pixel size of the square icon. Default 24. */\n  size?: number;\n  /** Accessible name. Without it the icon is decorative (aria-hidden). */\n  title?: string;\n  className?: string;",
+    "CopyIcon": "/** Pixel size of the square icon. Default 24. */\n  size?: number;\n  /** Accessible name. Without it the icon is decorative (aria-hidden). */\n  title?: string;\n  className?: string;",
+    "Chevron": "/** Sized by CSS (1em); inherits currentColor. */\n  className?: string;",
+    "Layout": "",
+    "CaseStudyPage": "",
+    "Button": "/** Router link target. Needs a router around the component. */\n  to?: string;\n  href?: string;\n  variant?: 'solid' | 'secondary' | 'link' | 'soft';\n  size?: 'md' | 'sm';\n  color?: string;\n  textColor?: string;\n  hoverColor?: string;\n  icon?: React.ReactNode;\n  iconPosition?: 'start' | 'end';\n  className?: string;\n  style?: React.CSSProperties;\n  onClick?: React.MouseEventHandler;\n  type?: 'button' | 'submit' | 'reset';\n  children?: React.ReactNode;"
+  },
+  "docsMap": {
+    "Button": ".design-sync/docs/Button.md",
+    "ChevronLeftIcon": ".design-sync/docs/ChevronLeftIcon.md",
+    "ChevronLeftBoldIcon": ".design-sync/docs/ChevronLeftBoldIcon.md",
+    "ExternalLinkIcon": ".design-sync/docs/ExternalLinkIcon.md",
+    "ArrowDownIcon": ".design-sync/docs/ArrowDownIcon.md",
+    "PlayIcon": ".design-sync/docs/PlayIcon.md",
+    "MagnifierIcon": ".design-sync/docs/MagnifierIcon.md",
+    "EyeIcon": ".design-sync/docs/EyeIcon.md",
+    "CompassIcon": ".design-sync/docs/CompassIcon.md",
+    "PencilIcon": ".design-sync/docs/PencilIcon.md",
+    "MobileIcon": ".design-sync/docs/MobileIcon.md",
+    "BrainIcon": ".design-sync/docs/BrainIcon.md",
+    "CopyIcon": ".design-sync/docs/CopyIcon.md",
+    "Chevron": ".design-sync/docs/Chevron.md",
+    "Layout": ".design-sync/docs/Layout.md",
+    "CaseStudyPage": ".design-sync/docs/CaseStudyPage.md"
+  },
+  "guidelinesGlob": [],
+  "overrides": {
+    "Layout": {
+      "cardMode": "single",
+      "viewport": "1440x900"
+    },
+    "CaseStudyPage": {
+      "cardMode": "single",
+      "viewport": "1440x900"
+    },
+    "Button": {
+      "cardMode": "column"
+    }
+  },
+  "readmeHeader": ".design-sync/conventions.md"
+}
